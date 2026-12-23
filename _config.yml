@@ -3,6 +3,11 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
+leftbar:
+  brand:
+    name: 山间来信
+    tagline: 记录阅读、旅行与日常
+    href: /
 title: Hexo
 subtitle: ''
 description: ''
@@ -13,7 +18,16 @@ timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+# URL 配置（项目站点必须带仓库名）
+url: https://zyxuni.github.io/hexo-docs
+root: /hexo-docs/
+
+# Deployment
+deploy:
+  type: git
+  repo: https://github.com/zyxuni/hexo-docs.git
+  branch: gh-pages
+
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -98,11 +112,6 @@ ignore:
 ## Themes: https://hexo.io/themes/
 theme: stellar
 
-# Deployment
-## Docs: https://hexo.io/docs/one-command-deployment
-deploy:
-  type: ''
-
 # AI配置 讯飞 12月31后开始收费
 aisummary:
   enable: true
@@ -114,3 +123,4 @@ aisummary:
   model: spark-x2.6-1.7b
   max_token: 5000
   concurrency: 2
+
