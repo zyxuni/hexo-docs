@@ -3,6 +3,9 @@ description: 从第一篇文章开始，整理自己的知识库。
 route:
   path: /wiki/hexo/
 active_menu: wiki
+leftbar:
+  brand:
+    source: site
 navigation:
   tree:
     入门:

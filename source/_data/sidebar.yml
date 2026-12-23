@@ -1,0 +1,20 @@
+# 标题用于悬停提示及无障碍名称，路径相对于站点根目录。
+shortcuts:
+  - title: 相册
+    icon: album
+    url: /album/
+  - title: 说说
+    icon: talks
+    url: /talks/
+  - title: 备忘录
+    icon: memo
+    url: /memo/
+  - title: 博客
+    icon: blog
+    url: /blog/
+  - title: 笔记
+    icon: notes
+    url: /notebooks/
+  - title: Wiki
+    icon: wiki
+    url: /wiki/

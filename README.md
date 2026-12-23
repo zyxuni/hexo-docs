@@ -170,6 +170,14 @@ npm run deploy
 
 如果修改配置后预览没有更新，请停止预览服务并重新启动；仍有旧缓存时执行 `npm run clean`，再运行 `npm run server`。
 
+## 侧栏快捷入口
+
+头像、姓名和个签在 `_config.stellar.yml` 的 `leftbar.brand` 中设置。六个快捷图标在 `source/_data/sidebar.yml` 中配置，文字菜单和“最近更新”继续使用主题配置。快捷入口不替代文字菜单。
+
+相册内容编辑 `source/album/index.md`，图片放入 `source/images/` 后按现有图片格式添加；说说内容编辑 `source/talks/index.md`，可按日期增加短段落。二者均为静态页面，保存后重新生成、部署即可更新。
+
+快捷图标样式位于 `source/css/sidebar-shortcuts.css`，插入逻辑位于 `scripts/sidebar-shortcuts.js`，无需修改主题安装包。
+
 ## 首页动画与主题默认背景
 
 网站根目录 `/hexo-docs/` 是独立动态欢迎页，点击“进入知识库”进入 `/hexo-docs/blog/`。内容页使用浅海蓝渐变与自动明暗配色，叠加青绿、水蓝透明 Ferrofluid 水波，不启用点击烟花。

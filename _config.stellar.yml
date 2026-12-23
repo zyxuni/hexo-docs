@@ -33,7 +33,7 @@ leftbar:
       src: /hexo-docs/images/whale.jpeg
       variant: avatar
     name: zyxuin
-    tagline: 个人知识库
+    tagline: 保持好奇，慢慢生长
     href: /
     search: true
   menu: &knowledge_menu
@@ -69,6 +69,8 @@ profiles:
   wiki:
     active_menu: wiki
     leftbar:
+      brand:
+        source: site
       menu: *knowledge_menu
       widgets: [tree, recent]
   notebooks:
@@ -79,3 +81,7 @@ profiles:
     active_menu: notebooks
 
 # 内容页使用主题默认背景，不加载自定义背景效果。
+
+# 侧栏快捷图标样式；不影响首页。
+inject:
+  head_end: '<link rel="stylesheet" href="/hexo-docs/css/sidebar-shortcuts.css">'
