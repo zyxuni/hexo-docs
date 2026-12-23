@@ -3,18 +3,13 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-leftbar:
-  brand:
-    name: 山间来信
-    tagline: 记录阅读、旅行与日常
-    href: /
-title: Hexo
+title: zyxuni的个人知识库
 subtitle: ''
 description: ''
 keywords:
-author: John Doe
-language: en
-timezone: ''
+author: zyxuni
+language: zh-CN
+timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
@@ -22,35 +17,32 @@ timezone: ''
 url: https://zyxuni.github.io/hexo-docs
 root: /hexo-docs/
 
-# Deployment
-deploy:
-  type: git
-  repo: https://github.com/zyxuni/hexo-docs.git
-  branch: gh-pages
-
+avatar: /images/whale.jpeg
+cover: true
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
   trailing_index: true # Set to false to remove trailing 'index.html' from permalinks
   trailing_html: true # Set to false to remove trailing '.html' from permalinks
 
-# Directory
-source_dir: source
-public_dir: public
-tag_dir: tags
-archive_dir: archives
-category_dir: categories
-code_dir: downloads/code
+# Directory 文件夹
+source_dir: source # Source 文件夹 存储内容的位置
+public_dir: public # Public 文件夹 生成静态站点的位置
+tag_dir: tags # 标签文件夹
+archive_dir: archives # 归档文件夹
+category_dir: categories # 分类文件夹
+code_dir: downloads/code # 代码下载文件夹
 i18n_dir: :lang
 skip_render:
+# 匹配到的文件将会被不做改动地复制到 public 目录中。 您可使用 glob 表达式来匹配路径。
 
-# Writing
+# Writing 文章
 new_post_name: :title.md # File name of new posts
-default_layout: post
-titlecase: false # Transform title into titlecase
+default_layout: post # 预设布局
+titlecase: false # Transform title into titlecase # 标题转换为标题格式
 external_link:
-  enable: true # Open external links in new tab
-  field: site # Apply to the whole site
+  enable: true # Open external links in new tab # 打开外部链接在新标签页
+  field: site # Apply to the whole site # 应用于整个站点
   exclude: ''
 filename_case: 0
 render_drafts: false
@@ -73,15 +65,17 @@ prismjs:
 # path: Root path for your blogs index page. (default = '')
 # per_page: Posts displayed per page. (0 = disable pagination)
 # order_by: Posts order. (Order by date descending by default)
-index_generator:
-  path: ''
+# 首页设置
+index_generator: # 生成帖子归档
+  path: blog # 博客列表移到 /blog/，根目录作为欢迎页
   per_page: 10
   order_by: -date
 
 # Category & Tag
-default_category: uncategorized
-category_map:
-tag_map:
+# 分类 & 标签
+default_category: uncategorized # 默认分类
+category_map: # 分类映射
+tag_map: # 标签映射
 
 # Metadata elements
 ## https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
@@ -111,6 +105,13 @@ ignore:
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
 theme: stellar
+
+# Deployment
+# 部署
+deploy:
+  type: git
+  repo: https://github.com/zyxuni/hexo-docs.git
+  branch: gh-pages
 
 # AI配置 讯飞 12月31后开始收费
 aisummary:

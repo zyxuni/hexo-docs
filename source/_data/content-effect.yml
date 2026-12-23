@@ -1,0 +1,14 @@
+# 内容页海面流光；首页仍使用独立的 welcome.yml。
+enabled: false
+effect:
+  type: ferrofluid
+  options:
+    colors: ['#168FAD', '#32B7B0', '#65BED1']
+    speed: 0.22
+    flowDirection: right
+    mouseInteraction: true
+    opacity: 0.8
+    scale: 1.3
+    turbulence: 0.65
+    fluidity: 0.2
+    glow: 1.6

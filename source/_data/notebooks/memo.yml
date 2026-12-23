@@ -1,0 +1,10 @@
+name: 备忘录
+description: 随手记录待办、想法和需要回顾的事情。
+route:
+  path: /memo/
+active_menu: memo
+listing:
+  order: 2
+  sort:
+    field: updated
+    direction: desc

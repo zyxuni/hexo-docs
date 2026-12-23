@@ -1,15 +1,4 @@
 # _config.stellar.yml
-#配置导航菜单
-leftbar:
-  menu:
-    - id: post
-      title: 文章
-      icon: default:documents
-      url: /
-    - id: about
-      title: 关于
-      icon: default:profile
-      url: /about/
 # 外观预设
 appearance:
   preset: minimal
@@ -20,9 +9,6 @@ appearance:
     link: '#287cc1'
 # 阅读增强
 features:
-  card_hover:
-    spotlight: true
-    tilt: true
   reveal:
     enabled: true
     duration: 800
@@ -39,3 +25,57 @@ article:
     pinned_layout: flat
     show_tags: true
   show_reading_time: true
+# 左侧栏：头像带项目路径；菜单链接由主题自动加上 /hexo-docs/ 前缀。
+leftbar:
+  enabled: true
+  brand:
+    image:
+      src: /hexo-docs/images/whale.jpeg
+      variant: avatar
+    name: zyxuin
+    tagline: 个人知识库
+    href: /
+    search: true
+  menu: &knowledge_menu
+    - id: wiki
+      title: Wiki
+      icon: default:documents
+      url: /wiki/
+    - id: post
+      title: 博客
+      icon: default:edit
+      url: /blog/
+    - id: notebooks
+      title: 笔记
+      icon: default:notebook
+      url: /notebooks/
+    - id: memo
+      title: 备忘录
+      icon: default:pin
+      url: /memo/
+  widgets: [recent]
+
+# 主题自带搜索，无需额外安装搜索插件。
+search:
+  provider: local
+  local:
+    scope: all
+    include_content: true
+
+# Wiki 默认会隐藏主菜单，这里保留四个入口，并把最近更新放在目录下方。
+profiles:
+  wiki_index:
+    active_menu: wiki
+  wiki:
+    active_menu: wiki
+    leftbar:
+      menu: *knowledge_menu
+      widgets: [tree, recent]
+  notebooks:
+    active_menu: notebooks
+  notebook:
+    active_menu: notebooks
+  note:
+    active_menu: notebooks
+
+# 内容页使用主题默认背景，不加载自定义背景效果。

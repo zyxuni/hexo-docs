@@ -1,0 +1,53 @@
+# 仅欢迎首页使用；复用 Stellar 内置 Hero 效果注册表与渲染器。
+#hero:
+#  enabled: true
+#  background:
+#    effect:
+#      type: strands
+#      options:
+#        colors: ['#F97316', '#7C3AED', '#06B6D4']
+#        glass: true
+
+#
+#hero:
+#  enabled: true
+#  background:
+#    effect:
+#      type: light-rays
+#      options:
+#        raysOrigin: top-center
+#        raysColor: '#00ffff'
+#        raysSpeed: 1.5
+#        lightSpread: 0.8
+#        rayLength: 1.2
+#        followMouse: true
+#        mouseInfluence: 0.1
+#        noiseAmount: 0.1
+#        distortion: 0.05
+
+hero:
+  enabled: true
+  background:
+    effect:
+      type: ferrofluid
+      options:
+        colors: ['#ffffff', '#06B6D4', '#E0F2FE']
+        backgroundColor: '#03010A'
+        speed: 0.5
+        flowDirection: down
+        mouseInteraction: true
+
+#hero:
+#  enabled: true
+#  background:
+#    effect:
+#      type: galaxy
+#      options:
+#        starSpeed: 2
+#        hueShift: 140
+#        mouseInteraction: true
+#        backgroundColor: '#03010A'
+
+
+
+

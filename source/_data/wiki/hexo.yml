@@ -1,0 +1,10 @@
+name: Hexo 入门
+description: 从第一篇文章开始，整理自己的知识库。
+route:
+  path: /wiki/hexo/
+active_menu: wiki
+navigation:
+  tree:
+    入门:
+      - /
+      - /writing/
