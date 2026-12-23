@@ -1,0 +1,41 @@
+# _config.stellar.yml
+#配置导航菜单
+leftbar:
+  menu:
+    - id: post
+      title: 文章
+      icon: default:documents
+      url: /
+    - id: about
+      title: 关于
+      icon: default:profile
+      url: /about/
+# 外观预设
+appearance:
+  preset: minimal
+  color_scheme: auto
+  colors:
+    primary: '#39a7b5'
+    accent: '#ee7858'
+    link: '#287cc1'
+# 阅读增强
+features:
+  card_hover:
+    spotlight: true
+    tilt: true
+  reveal:
+    enabled: true
+    duration: 800
+    interval: 200
+    distance: 8
+    blur: 4
+  lazy_loading:
+    transition: fade
+    auto_aspect_ratio: true
+# 全站文章卡片和置顶区
+article:
+  listing:
+    card_layout: classic
+    pinned_layout: flat
+    show_tags: true
+  show_reading_time: true
