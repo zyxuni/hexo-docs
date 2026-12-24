@@ -12,6 +12,8 @@ tags:
 把常用操作收进小卡片，随用随查。
 
 {% shortcut_cards %}
+- title: 快速选择重写方法
+  keys: 'control + o'
 - title: 隐藏 / 显示程序坞
   keys: 'command + option + D'
 - title: 打开 Surround With 窗口
@@ -22,6 +24,8 @@ tags:
   keys: 'control + shift + R'
 - title: 光标到行首或行尾
   keys: 'command + ← / →'
+- title: 光标到文件首或文件尾
+  keys: 'FN + command + ← / →'
 - title: 返回上一个光标位置
   keys: 'command + ['
 - title: 前进到下一个光标位置

@@ -1392,3 +1392,359 @@ public class Test5 {
 **使用场景：**
 
 如果某个Lambda表达式里只是在创建对象，并且`→`前后参数情况一致，就可以使用构造器引用。
+```java
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+public class Test6 {
+    public static void main(String[] args) {
+        // 构造器引用
+        // 创建了接口的匿名内部类对象
+        // CarFactory cf = new CarFactory() {
+        //     @Override
+        //     public Car getCar(String name) {
+        //         return new Car(name);
+        //     }
+        // };
+
+        // CarFactory cf = name -> new Car(name); // 构造器引用
+        CarFactory cf = Car::new;
+        Car c1 = cf.getCar("宝马"); // 等价与 Car c1 = new Car("宝马");
+        System.out.println(c1);
+
+    }
+}
+
+@FunctionalInterface
+interface CarFactory {
+    Car getCar(String name);
+}
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+class Car {
+    private String name;
+}
+```
+
+## String类
+
+String类是Java中非常常用的一个类，它提供了许多方法来操作字符串。以下是一些常用的方法：
+
+### String创建字符串对象的方式
+> 推荐使用字符串常量创建，因为字符串常量创建的字符串对象会存储在字符串常量池中，且相同内容的字符串只存储一份，可以节省内存空间。
+> 通过new方式创建字符串对象，每new一次都会产生一个行的对象放在堆内存中。
+- 方式一：使用字符串常量创建
+  ```java
+    String str1 = "Hello, World!";
+  ```
+- 方式二：使用new关键字创建,调用String类的构造初始化字符串对象
+  ```java
+      String str2 = new String("Hello, World!");
+    
+  ```
+字符串对象的内容比较，千万不要用 == 默认比较地址，字符串对象内容一样时，地址不一定一样，应该用equals方法
+### 常用方法
+- `public int length()`：返回字符串的长度
+- `public char charAt(int index)`：返回指定索引处的字符
+- `public char charAt(int index)`：返回指定索引处的字符
+- `public int length()`：返回字符串的长度
+- `public String substring(int beginIndex, int endIndex)`：返回从beginIndex到endIndex的子字符串
+- `public String concat(String str)`：将指定字符串连接到此字符串的末尾
+- `public String replace(char oldChar, char newChar)`：返回一个新字符串，它是此字符串的调用者，其中所有出现的oldChar都被替换为newChar
+- `public boolean equals(Object anObject)`：比较两个字符串是否相等
+- `public boolean equalsIgnoreCase(String anotherString)`：比较两个字符串是否相等，忽略大小写
+- `public boolean isEmpty()`：判断字符串是否为空
+- `public String trim()`：返回一个新字符串，它是此字符串的调用者，删除前导和尾随空格
+- `public String[] split(String regex)`：根据指定的正则表达式将字符串分割成子字符串，并返回一个包含这些子字符串的数组
+
+## 集合
+数组定义完成并启动后，长度就固定了。
+集合是一种容器，用来装数据的，类似与数组，但集合的长度是可变的。
+集合有很多种，常用的有ArrayList、LinkedList、HashMap、HashSet等。
+还有Set、HashSet、TreeSet、LinkedHashSet、Map、HashMap、TreeMap、LinkedHashMap、List、ArrayList、LinkedList等。
+
+### ArrayList
+ArrayList是一个动态数组，可以动态添加和删除元素。
+**常用方法**
+- `public boolean add(E e)`：将指定元素添加到列表的末尾
+- `public void add(int index, E element)`：在列表的指定位置插入指定元素
+- `public E get(int index)`：返回列表中指定位置的元素
+- `public E remove(int index)`：移除列表中指定位置的元素,返回被删除的元素
+- `public boolean remove(Object o)`：移除列表中第一个出现的指定元素，返回是否删除成功
+- `public int size()`：返回列表中元素的数量
+- `public E set(int index, E element)`：用指定元素替换列表中指定位置的元素，返回被替换的元素
+
+## GUI图形用户界面
+GUI（Graphical User Interface）图形用户界面，是一种用于与计算机进行交互的界面，通过图形元素和控件实现人机交互。
+Java提供了Swing和AWT两个包，用于创建GUI图形用户界面。Swing是基于Java的AWT包开发的，提供了更多的组件和更好的外观。
+- AWT
+  -提供了一组原生的GUI组件，依赖与操作系统的本地窗口系统
+- Swing
+  - 基于AWT，提供了更丰富的GUI组件，轻量级组件
+  - 提供了一组跨平台的GUI组件，不依赖于操作系统的本地窗口系统
+**常用的Swing组件：**
+- JFrame:窗口
+- JPanel:面板
+- JButton:按钮
+- JTextField:文本框
+- JTextArea:文本区域
+- JComboBox:下拉列表
+- JCheckBox:复选框
+- JRadioButton:单选按钮
+- JMenuBar:菜单栏
+- JMenu:菜单
+- JMenuItem:菜单项
+
+
+### 什么是布局管理器？
+
+布局管理器（Layout Manager）是Java Swing中用于控制容器中组件排列和大小的对象。它们决定了组件在容器中的布局方式，避免了手动设置每个组件的位置和大小，从而简化了GUI设计过程。
+
+**常见的布局管理器**
+布局管理器它们可以决定组件在容器中的布局方式，避免了手动设置每个组件的位置和大小，从而简化了GUI设计过程。
+- FlowLayout : 水平布局
+- BorderLayout : 方向布局
+- GridLayout : 网格布局
+- BoxLayout : 方位
+
+#### FlowLayout
+
+- **简介**: FlowLayout 是最简单的布局管理器，它按水平方向从左到右排列组件，当一行排满时，自动换到下一行。
+
+- **特点**
+
+  - 默认居中对齐，可以设置为左对齐或右对齐。
+  - 适用于需要简单排列的场景。
+
+- **代码示例**
+
+  ```java
+  import java.awt.*;
+  
+  public class FlowLayoutExample {
+      public static void main(String[] args) {
+          JFrame frame = new JFrame("FlowLayout Example");
+          frame.setSize(400, 300);
+          frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+  
+          frame.setLayout(new FlowLayout());
+  
+          frame.add(new JButton("Button 1"));
+          frame.add(new JButton("Button 2"));
+          frame.add(new JButton("Button 3"));
+          frame.add(new JButton("Button 4"));
+          frame.add(new JButton("Button 5"));
+  
+          frame.setVisible(true);
+      }
+  }
+  ```
+
+#### BorderLayout
+
+- **简介**: BorderLayout 将容器划分为五个区域：东、南、西、北和中（East, South, West, North, Center）。每个区域只能添加一个组件，未添加组件的区域保持空白。
+
+- **特点**
+
+  - 适用于需要在特定区域布局组件的场景。
+  - 中间区域会占据所有剩余的空间。
+
+- **代码示例**
+
+  ```java
+  import java.awt.*;
+  
+  public class BorderLayoutExample {
+      public static void main(String[] args) {
+          JFrame frame = new JFrame("BorderLayout Example");
+          frame.setSize(400, 300);
+          frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+  
+          frame.setLayout(new BorderLayout());
+  
+          frame.add(new JButton("North"), BorderLayout.NORTH);
+          frame.add(new JButton("South"), BorderLayout.SOUTH);
+          frame.add(new JButton("East"), BorderLayout.EAST);
+          frame.add(new JButton("West"), BorderLayout.WEST);
+          frame.add(new JButton("Center"), BorderLayout.CENTER);
+  
+          frame.setVisible(true);
+      }
+  }
+  ```
+
+#### GridLayout
+
+- **简介**: GridLayout 将容器划分为等大小的网格，每个网格中可以添加一个组件，所有组件大小相同。
+
+- **特点**
+
+  - 适用于需要均匀排列组件的场景。
+  - 行和列的数量可以指定。
+
+- **代码示例**
+
+  ```java
+  java复制代码import javax.swing.*;
+  import java.awt.*;
+  
+  public class GridLayoutExample {
+      public static void main(String[] args) {
+          JFrame frame = new JFrame("GridLayout Example");
+          frame.setSize(400, 300);
+          frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+  
+          frame.setLayout(new GridLayout(2, 3)); // 2行3列的网格
+  
+          frame.add(new JButton("Button 1"));
+          frame.add(new JButton("Button 2"));
+          frame.add(new JButton("Button 3"));
+          frame.add(new JButton("Button 4"));
+          frame.add(new JButton("Button 5"));
+          frame.add(new JButton("Button 6"));
+  
+          frame.setVisible(true);
+      }
+  }
+  ```
+
+#### BoxLayout
+
+- **简介**: BoxLayout 能够沿着单一轴线（X轴或Y轴）排列组件。可以创建水平（X轴）或垂直（Y轴）排列的布局。
+
+- **特点**
+
+  - 适用于需要沿单一方向排列组件的场景。
+  - 可以通过添加垂直或水平间隔（Glue、Strut）来调整组件间距。
+
+- **代码示例**
+
+  ```java
+  import java.awt.*;
+  
+  public class BoxLayoutExample {
+      public static void main(String[] args) {
+          JFrame frame = new JFrame("BoxLayout Example");
+          frame.setSize(400, 300);
+          frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+  
+          JPanel panel = new JPanel();
+          panel.setLayout(new BoxLayout(panel, BoxLayout.Y_AXIS)); // 垂直排列
+  
+          panel.add(new JButton("Button 1"));
+          panel.add(Box.createVerticalStrut(10)); // 添加垂直间隔
+          panel.add(new JButton("Button 2"));
+          panel.add(Box.createVerticalStrut(10));
+          panel.add(new JButton("Button 3"));
+          panel.add(Box.createVerticalStrut(10));
+          panel.add(new JButton("Button 4"));
+  
+          frame.add(panel);
+          frame.setVisible(true);
+      }
+  }
+  ```
+
+这些示例展示了布局管理器在Java Swing中的基本用法。你可以根据实际需求选择合适的布局管理器来设计你的GUI应用程序。
+### 事件处理
+在GUI编程中，事件的处理是通过事件监听器来完成的。
+**常用的事件监听器对象**
+- 点击事件监听器（ActionListener）
+- 鼠标事件监听器（MouseListener）
+- 键盘事件监听器（KeyListener）
+**事件的几种常见写法：**
+- 直接提供实现类，用于创建事件监听对象
+- 直接使用匿名内部类，用于创建事件监听对象
+- 自定义窗口，让窗口对象实现事件接口（一般采用这种）
+**第一、二种实现：**
+```java
+
+import javax.swing.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+
+public class JframeDemo1 {
+    public static void main(String[] args) {
+        // 快速入门一下GUI Swing编程
+        JFrame frame = new JFrame("登录");
+        JPanel panel = new JPanel();
+        frame.add(panel);
+
+        frame.setSize(400,300);
+        frame.setLocationRelativeTo(null); // 居中显示
+
+        JButton button = new JButton("登录");
+        panel.add(button);
+
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);// 关闭窗口退出程序
+        frame.setVisible(true);// 让窗口显示出来
+
+        // 直接使用匿名内部类，代表事件监听对象
+        // button.addActionListener(new ActionListener() {
+        //     @Override
+        //     public void actionPerformed(ActionEvent e) {
+        //         JOptionPane.showMessageDialog(frame, "登录成功");
+        //     }
+        // });
+
+        button.addActionListener(new myActionListener(frame));
+    }
+}
+
+// 直接提供实现类，用于创建事件监听对象
+class myActionListener implements ActionListener {
+    private JFrame jf;
+    public myActionListener(JFrame jf) {
+        this.jf = jf;
+    }
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        JOptionPane.showMessageDialog(jf, "登录成功");
+    }
+}
+
+```
+**第三种方法实现：**
+
+```java
+
+import javax.swing.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+
+public class JFrameDemo2 {
+    public static void main(String[] args) {
+        new LoginFrame();
+    }
+}
+// 让他继承JFrame自己就称为Frame窗口，然后实现 ActionListener 接口，重写 actionPerformed 方法
+// LoginFrame 不仅是窗口角色也是事件角色了
+class  LoginFrame extends JFrame implements ActionListener {
+    public LoginFrame() {
+        this.setSize(400, 300);
+        this.setTitle("登录窗口");
+        this.setLocationRelativeTo(null);
+        this.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        init();
+        this.setVisible(true);
+    }
+    public void init() {
+        JButton btn = new JButton("登录");
+        btn.addActionListener(this); // this 指的是当前对象，即 LoginFrame 对象
+        JPanel panel = new JPanel();
+        panel.add(btn);
+        this.add(panel);
+
+    }
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        JO****ptionPane.showMessageDialog(this, "登录成功");
+    }
+
+}
+
+```
+

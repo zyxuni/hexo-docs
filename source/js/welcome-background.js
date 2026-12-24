@@ -10,6 +10,8 @@
   const settings = JSON.parse(configElement.textContent);
   if (document.body.classList.contains('welcome-page')) {
     document.body.style.setProperty('--welcome-background', settings.background);
+  } else if (settings.background) {
+    document.body.style.setProperty('--reading-background', settings.background);
   }
   if (!settings.enabled) return;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -33,7 +35,8 @@
   function sync() {
     cancelAnimationFrame(frame); frame = 0; last = 0;
     if (!renderer) return;
-    if (!motion.matches && !document.hidden) frame = requestAnimationFrame(draw);
+    const enabled = document.body.classList.contains('welcome-page') || document.documentElement.dataset.readingTheme === 'cosmic';
+    if (enabled && !motion.matches && !document.hidden) frame = requestAnimationFrame(draw);
     else renderer.render(elapsed, pointer);
   }
   import(new URL(settings.resource.module.replace(/^\//, '../'), scriptUrl).href)
@@ -54,6 +57,7 @@
   }, {passive:true});
   document.addEventListener('pointerleave', () => {pointer.active = false;});
   document.addEventListener('visibilitychange', sync);
+  document.addEventListener('reading-theme-change', sync);
   motion.addEventListener('change', sync);
   addEventListener('pagehide', () => {cancelAnimationFrame(frame);frame = 0;});
   addEventListener('pageshow', sync);

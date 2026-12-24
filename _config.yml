@@ -110,7 +110,7 @@ theme: stellar
 # 部署
 deploy:
   type: git
-  repo: https://github.com/zyxuni/hexo-docs.git
+  repo: git@github.com:zyxuni/hexo-docs.git
   branch: gh-pages
 
 # AI配置 讯飞 12月31后开始收费

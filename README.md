@@ -219,7 +219,7 @@ npm run deploy
 
 ## 首页动画与主题默认背景
 
-网站根目录 `/hexo-docs/` 是独立动态欢迎页，点击“进入知识库”进入 `/hexo-docs/blog/`。内容页使用浅海蓝渐变与自动明暗配色，叠加青绿、水蓝透明 Ferrofluid 水波，不启用点击烟花。
+网站根目录 `/hexo-docs/` 是独立动态欢迎页，点击“进入知识库”进入 `/hexo-docs/blog/`。内容页共用首页的深色背景及原生 Ferrofluid 波动，使用深色文字配色。画布位于正文和导航底层，不使用覆盖文字的混合模式、整体透明度或背景模糊；正文与侧栏使用半透明深色底保护阅读对比度。
 
 - 首页文案与布局：`source/_welcome/index.html`。
 - 首页动画配置：`source/_data/welcome.yml`，使用主题内置 `hero.background.effect.type: ferrofluid`，白、青、冰蓝三色。改为 `galaxy` 且 `options: {}` 可切回星空。
@@ -229,4 +229,6 @@ npm run deploy
 
 首页动画尊重系统“减少动态效果”，后台自动停止绘制。不支持 WebGL 时显示静态底色。Strands 需要 WebGL 2。当前 Stellar 2.0.0 已是 npm latest 稳定版（2026-12-23 查询）。
 
-内容页水波单独配置在 `source/_data/content-effect.yml`，`enabled: false` 可关闭。`source/css/content-effect.css` 的 opacity 控制整体强度，不影响首页配置。
+内容页开关在 `source/_data/content-effect.yml`：`enabled: false` 可关闭，`inherit_home: true` 会直接继承 `welcome.yml` 的效果参数与底色。分层样式位于 `source/css/content-effect.css`；请保持画布 `z-index: -1`，不要把画布放到正文前面。
+
+内容页右下角的「内容主题」可以切换星海流光、默认暖纸、薄荷花园、晴空浅蓝、淡紫书笺。选择保存在当前浏览器中，跨页面和刷新后沿用；浅色主题隐藏并停止背景动画。独立欢迎首页不加载此切换器，布局和动画不受影响。主题名称与切换逻辑在 `source/js/reading-theme.js`，配色在 `source/css/content-effect.css`；默认暖纸直接沿用 Stellar 原生浅色样式。
