@@ -3,13 +3,15 @@ const { getHeroEffectDefinition } = require('hexo-theme-stellar/scripts/lib/hero
 hexo.extend.filter.register('after_render:html', function(html) {
   const marker = '<!-- CONTENT_EFFECT -->';
   if (!html.includes(marker)) return html;
-  const config = hexo.locals.get('data')['content-effect'] || {};
+  const data = hexo.locals.get('data');
+  const config = data['content-effect'] || {};
   if (config.enabled !== true) return html.replace(marker, '');
-  const effect = config.effect || {};
+  const effect = config.inherit_home ? data.welcome?.hero?.background?.effect || {} : config.effect || {};
   const definition = getHeroEffectDefinition(effect.type || 'ferrofluid');
   if (!definition) throw new Error(`Unknown content effect: ${effect.type}`);
   const settings = JSON.stringify({
     enabled: true,
+    background: definition.presentation(effect.options || {}).background,
     resource: {module: definition.module, defaults: definition.defaults},
     options: effect.options || {}
   }).replace(/</g, '\\u003c');

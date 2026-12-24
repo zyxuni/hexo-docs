@@ -2,7 +2,7 @@
 # 外观预设
 appearance:
   preset: minimal
-  color_scheme: auto
+  color_scheme: dark
   colors:
     primary: '#39a7b5'
     accent: '#ee7858'
@@ -80,8 +80,9 @@ profiles:
   note:
     active_menu: notebooks
 
-# 内容页使用主题默认背景，不加载自定义背景效果。
+# 内容页共用首页背景，画布位于正文和导航下方。
 
 # 侧栏快捷图标样式；不影响首页。
 inject:
-  head_end: '<link rel="stylesheet" href="/hexo-docs/css/sidebar-shortcuts.css">'
+  head_end: '<script src="/hexo-docs/js/reading-theme.js"></script><link rel="stylesheet" href="/hexo-docs/css/sidebar-shortcuts.css"><link rel="stylesheet" data-stellar-page-style href="/hexo-docs/css/content-effect.css">'
+  body_end: '<!-- CONTENT_EFFECT --><script defer src="/hexo-docs/js/welcome-background.js?v=6"></script>'
