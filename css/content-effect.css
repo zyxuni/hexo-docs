@@ -1,10 +1,40 @@
-/* Content pages only: shallow sea colors with the built-in Ferrofluid ripples. */
-body:not(.welcome-page){background:radial-gradient(ellipse at 12% 8%,#edfafa 0%,transparent 55%),linear-gradient(145deg,#edf7fb 0%,#dceff4 55%,#d4ecee 100%);background-attachment:fixed}
-.content-flow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;opacity:.42;mix-blend-mode:multiply}
-:root[data-theme="dark"] body:not(.welcome-page){background:linear-gradient(145deg,#102b3a,#153d49 60%,#16434a)}
-:root[data-theme="dark"] .content-flow{mix-blend-mode:screen;opacity:.22}
-@media(prefers-color-scheme:dark){
-  :root:not([data-theme]) body:not(.welcome-page){background:linear-gradient(145deg,#102b3a,#153d49 60%,#16434a)}
-  :root:not([data-theme]) .content-flow{mix-blend-mode:screen;opacity:.22}
+/* Layering: page background -> transparent effect -> readable content.
+   Never blend or fade the foreground text together with the canvas. */
+html[data-reading-theme="cosmic"] body:not(.welcome-page){isolation:isolate;background:var(--reading-background,#03010A)}
+html[data-reading-theme="cosmic"] .content-flow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;opacity:1;mix-blend-mode:normal}
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .site-shell{position:relative;z-index:0;background:transparent;filter:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .site-background{display:none}
+html[data-reading-theme="cosmic"] body:not(.welcome-page) #main{background:linear-gradient(135deg,rgba(210,198,240,.055),rgba(167,200,250,.02)),rgba(3,1,10,.35);border:1px solid rgba(224,210,255,.12);border-radius:20px;backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .site-region--leftbar .site-region__surface,
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .site-region--rightbar .site-region__surface{background:rgba(3,1,10,.72);backdrop-filter:none;-webkit-backdrop-filter:none}
+
+/* Only listing surfaces: leave prose plugins, covers and hover layers intact. */
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .post-list .post-card.post,
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .post-list.wiki .wiki-card{
+  box-sizing:border-box;
+  border:1px solid rgba(224,210,255,.22);
+}
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .post-list:not(.topic) .post-card:not(.photo),
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .post-list.wiki .wiki-card.no-cover{
+  background-color:rgba(23,22,37,.65);
+  background-image:linear-gradient(135deg,rgba(210,198,240,.08),rgba(167,200,250,.025));
+}
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .post-list .post-card.post:hover,
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .post-list .post-card.post:focus-visible,
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .post-list.wiki .wiki-card:hover,
+html[data-reading-theme="cosmic"] body:not(.welcome-page) .post-list.wiki .wiki-card:focus-visible{
+  border-color:rgba(170,223,241,.55);
 }
 @media(prefers-reduced-motion:reduce){.content-flow{display:none}}
+
+/* The paper preset uses Stellar's original light palette without overrides. */
+html:not([data-reading-theme="cosmic"]) .content-flow{display:none}
+html:root[data-reading-theme="mint"]{--background:#edf5ef;--card:#f7fbf7}
+html:root[data-reading-theme="blue"]{--background:#edf3fa;--card:#f7faff}
+html:root[data-reading-theme="lavender"]{--background:#f3eff8;--card:#fbf8ff}
+html[data-reading-theme]:not([data-reading-theme="cosmic"]):not([data-reading-theme="paper"]) .post-list .post-card.post,
+html[data-reading-theme]:not([data-reading-theme="cosmic"]):not([data-reading-theme="paper"]) .post-list.wiki .wiki-card{border:1px solid var(--block-border);background-color:var(--card)}
+.reading-theme-switch{position:fixed;right:18px;bottom:18px;z-index:100;display:flex;align-items:center;gap:8px;padding:10px 12px;border:1px solid var(--block-border);border-radius:14px;background:var(--card);color:var(--text);box-shadow:0 4px 20px #00000014;font-size:13px}
+.reading-theme-switch select{max-width:150px;padding:5px;border:1px solid var(--block-border);border-radius:7px;color:inherit;background:var(--card);font:inherit;cursor:pointer}
+.reading-theme-switch select:focus-visible{outline:2px solid var(--theme);outline-offset:3px}
+@media(max-width:600px){.reading-theme-switch{right:10px;bottom:10px;padding:7px 9px}.reading-theme-switch span{display:none}}
