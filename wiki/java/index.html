@@ -1,0 +1,1035 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+  
+  <meta charset="utf-8">
+  <meta name="hexo-theme" content="https://github.com/xaoxuu/hexo-theme-stellar/tree/2.0.0" theme-name="Stellar" theme-version="2.0.0">
+  
+  
+  <meta name="generator" content="Hexo 8.1.2">
+  <meta http-equiv="x-dns-prefetch-control" content="on">
+  
+  <meta name="renderer" content="webkit">
+  <meta name="force-rendering" content="webkit">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+  <meta name="HandheldFriendly" content="True">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000">
+  <meta name="theme-color" content="#f9fafb">
+  <title data-stellar-page-meta="">Java 知识库 - zyxuni的个人知识库</title>
+  <script data-stellar-script="core">
+    (function () {
+      var key = 'stellar:v2:leftbar-state';
+      var fallback = "expanded";
+      try {
+        var value = localStorage.getItem(key);
+        document.documentElement.dataset.leftbarState = value === 'collapsed' || value === 'expanded' ? value : fallback;
+      } catch (error) {
+        document.documentElement.dataset.leftbarState = fallback;
+      }
+    })();
+  </script>
+
+  <meta name="description" content="整理 Java 学习内容" data-stellar-page-meta="">
+<meta property="og:type" content="website" data-stellar-page-meta="">
+<meta property="og:title" content="Java 知识库" data-stellar-page-meta="">
+<meta property="og:url" content="https://zyxuni.github.io/hexo-docs/wiki/java/" data-stellar-page-meta="">
+<meta property="og:site_name" content="zyxuni的个人知识库" data-stellar-page-meta="">
+<meta property="og:description" content="整理 Java 学习内容" data-stellar-page-meta="">
+<meta property="og:locale" content="zh_CN" data-stellar-page-meta="">
+<meta property="og:image" content="https://zyxuni.github.io/hexo-docs/images/JDK.jpg" data-stellar-page-meta="">
+<meta property="article:author" content="zyxuni" data-stellar-page-meta="">
+<meta name="twitter:card" content="summary" data-stellar-page-meta="">
+<meta name="twitter:image" content="https://zyxuni.github.io/hexo-docs/images/JDK.jpg" data-stellar-page-meta=""><meta name="twitter:title" content="Java 知识库" data-stellar-page-meta="">
+  
+  
+  
+
+  <!-- feed -->
+  
+
+  <link rel="preload" href="/hexo-docs/css/main.css?v=2.0.0" as="style">
+  <link rel="stylesheet" href="/hexo-docs/css/main.css?v=2.0.0">
+  <style>:root{--text-loading:"正在加载";--text-loading-error:"加载失败，请稍后重试。"}</style>
+
+
+  
+
+  
+
+  <script type="application/ld+json" data-stellar-page-meta="">{"@context":"https://schema.org","@type":"WebPage","@id":"https://zyxuni.github.io/hexo-docs/wiki/java/","name":"Java 知识库","description":"整理 Java 学习内容","url":"https://zyxuni.github.io/hexo-docs/wiki/java/","isPartOf":{"@type":"WebSite","name":"zyxuni的个人知识库","url":"https://zyxuni.github.io/hexo-docs"}}</script>
+  <link rel="stylesheet" href="/hexo-docs/css/sidebar-shortcuts.css">
+
+  <link rel="stylesheet" href="/hexo-docs/css/stellar-icons.css?v=7c185ad1a9a79674">
+  <link rel="preload" as="script" href="/hexo-docs/js/stellar-icons.js?v=3ee7da9b9a35894b">
+  
+  
+</head>
+<body data-page-type="content" data-page-layout="page" data-article-style="tech"><div data-stellar-runtime-region="" id="site-cover" class="site-cover"></div><div class="site-shell" id="start" data-regions="leftbar rightbar"><div class="site-workspace">
+<aside data-stellar-runtime-region="" id="leftbar-region" class="site-region site-region--leftbar" data-region="leftbar" aria-label="Leftbar"><div class="site-region__surface ui-surface"><div class="site-region__decoration" aria-hidden="true"></div><div class="site-region__viewport"><header class="site-region__header site-region__zone site-region__zone--top">
+    <div class="widget-instance widget-instance--brand" data-widget-id="leftbar:fixed:brand" data-presentation="leftbar" data-leftbar-rail="">
+<header class="brand-header brand-header--regular"><div class="brand-navigation"><a class="brand-navigation__back cap" href="/hexo-docs/wiki/"><span class="ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4-8 8 8 8"></path></svg></span><span>所有项目</span></a></div><div class="brand-navigation-rail">
+<nav class="menu dis-select">
+<div class="ui-collection" data-layout="list" data-variant="nav" data-density="auto">
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight is-icon-only" href="/hexo-docs/wiki/" title="所有项目" aria-label="所有项目">
+  
+  <span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4-8 8 8 8"></path></svg></span>
+  
+  
+  
+  
+</a>
+
+  
+</div>
+
+</nav>
+</div><div class="brand-wrap"><a class="brand-title" href="/hexo-docs/wiki/back/java/"><div class="brand-name">Java 知识库</div></a></div><nav class="sidebar-shortcuts" aria-label="快捷入口"><a class="sidebar-shortcut" href="/hexo-docs/album/" title="相册" aria-label="相册"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"></rect><circle cx="8" cy="10" r="1.5"></circle><path d="m4 18 5-5 4 4 3-3 4 4"></path></svg><span class="shortcut-tooltip" aria-hidden="true">相册</span></a><a class="sidebar-shortcut" href="/hexo-docs/talks/" title="说说" aria-label="说说"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 1-8 8H5l-3 3v-9a9 9 0 1 1 18-2Z"></path><path d="M7 10h8M7 14h5"></path></svg><span class="shortcut-tooltip" aria-hidden="true">说说</span></a><a class="sidebar-shortcut" href="/hexo-docs/memo/" title="备忘录" aria-label="备忘录"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 3h6v4H9zM9 12h6M9 16h4"></path></svg><span class="shortcut-tooltip" aria-hidden="true">备忘录</span></a><a class="sidebar-shortcut" href="/hexo-docs/blog/" title="博客" aria-label="博客"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 4 5 5M4 20l5-1L21 7a2 2 0 0 0-5-5L4 14z"></path></svg><span class="shortcut-tooltip" aria-hidden="true">博客</span></a><a class="sidebar-shortcut" href="/hexo-docs/notebooks/" title="笔记" aria-label="笔记"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C9 3 5 3 2 4v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-3-1-7-1-10 2Zm0 0v15"></path></svg><span class="shortcut-tooltip" aria-hidden="true">笔记</span></a><a class="sidebar-shortcut" href="/hexo-docs/wiki/" title="Wiki" aria-label="Wiki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="15" height="18" rx="2"></rect><path d="M5 7H2M5 12H2M5 17H2M10 8h6M10 12h6M10 16h4"></path></svg><span class="shortcut-tooltip" aria-hidden="true">Wiki</span></a></nav><div class="brand-search">
+
+<div class="ui-collection" data-layout="list" data-variant="nav" data-density="auto">
+  
+    
+<button class="ui-collection__item ui-interactive card-hover card-hover--spotlight search-trigger has-hover-surface" type="button" title="搜索" aria-label="搜索" data-shell-action="open-search" data-search-instance="leftbar-brand-search" data-search-domain="wiki:java" data-search-domain-label="Java 知识库" data-search-domain-blog="false">
+  
+  <span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Adapted from Google Material Icons by Material Design Authors - https://github.com/material-icons/material-icons/blob/master/LICENSE --><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3M3 13h3M3 18h8M16.83 13.83l3.76 3.76"></path><circle cx="14" cy="11" r="4"></circle></g></svg></span>
+  
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">搜索</span>
+      
+      
+    </span>
+  
+  <kbd class="search-shortcut" aria-hidden="true">⌘K</kbd>
+
+  
+</button>
+
+  
+</div>
+
+
+</div></header>
+</div>
+  </header>
+  <div class="site-region__body site-region__zone site-region__zone--body">
+    <div class="widget-instance widget-instance--menu" data-widget-id="leftbar:fixed:menu" data-presentation="leftbar" data-leftbar-rail="">
+
+
+<nav class="menu dis-select">
+<div class="ui-collection" data-layout="list" data-variant="nav" data-density="auto">
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight is-active" href="/hexo-docs/wiki/" title="Wiki" aria-current="page">
+  
+  <span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M5.879 2.879C5 3.757 5 5.172 5 8v8c0 2.828 0 4.243.879 5.121C6.757 22 8.172 22 11 22h2c2.828 0 4.243 0 5.121-.879C19 20.243 19 18.828 19 16V8c0-2.828 0-4.243-.879-5.121C17.243 2 15.828 2 13 2h-2c-2.828 0-4.243 0-5.121.879M8.25 17a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1-.75-.75M9 12.25a.75.75 0 0 0 0 1.5h6a.75.75 0 0 0 0-1.5zM8.25 9A.75.75 0 0 1 9 8.25h6a.75.75 0 0 1 0 1.5H9A.75.75 0 0 1 8.25 9" clip-rule="evenodd"></path><path fill="currentColor" d="M5.235 4.058C5 4.941 5 6.177 5 8v8c0 1.823 0 3.058.235 3.942L5 19.924c-.975-.096-1.631-.313-2.121-.803C2 18.243 2 16.828 2 14v-4c0-2.829 0-4.243.879-5.121c.49-.49 1.146-.707 2.121-.803zm13.53 15.884C19 19.058 19 17.822 19 16V8c0-1.823 0-3.059-.235-3.942l.235.018c.975.096 1.631.313 2.121.803C22 5.757 22 7.17 22 9.999v4c0 2.83 0 4.243-.879 5.122c-.49.49-1.146.707-2.121.803z" opacity=".5"></path></svg></span>
+  
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">Wiki</span>
+      
+      
+    </span>
+  
+  
+  <span class="ui-collection__indicator"></span>
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="/hexo-docs/blog/" title="博客">
+  
+  <span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><g fill="currentColor"><circle cx="12" cy="12" r="10" opacity=".5"></circle><path d="M13.9261 14.3018C14.1711 14.1107 14.3933 13.8885 14.8377 13.4441L20.378 7.90374C20.512 7.7698 20.4507 7.53909 20.2717 7.477C19.6178 7.25011 18.767 6.82414 17.9713 6.02835C17.1755 5.23257 16.7495 4.38186 16.5226 3.72788C16.4605 3.54892 16.2298 3.48761 16.0959 3.62156L10.5555 9.16192C10.1111 9.60634 9.88888 9.82854 9.69778 10.0736C9.47235 10.3626 9.27908 10.6753 9.12139 11.0062C8.98771 11.2867 8.88834 11.5848 8.68959 12.181L8.43278 12.9515L8.02443 14.1765L7.64153 15.3252C7.54373 15.6186 7.6201 15.9421 7.8388 16.1608C8.0575 16.3795 8.38099 16.4559 8.67441 16.3581L9.82308 15.9752L11.0481 15.5668L11.8186 15.31L11.8186 15.31C12.4148 15.1113 12.7129 15.0119 12.9934 14.8782C13.3243 14.7205 13.637 14.5273 13.9261 14.3018Z"></path><path d="M22.1127 6.16905C23.2952 4.98656 23.2952 3.06936 22.1127 1.88687C20.9302 0.704377 19.013 0.704377 17.8306 1.88687L17.6524 2.06499C17.4806 2.23687 17.4027 2.47695 17.4456 2.7162C17.4726 2.8667 17.5227 3.08674 17.6138 3.3493C17.796 3.87439 18.14 4.56368 18.788 5.21165C19.4359 5.85961 20.1252 6.20364 20.6503 6.38581C20.9129 6.4769 21.1329 6.52697 21.2834 6.55399C21.5227 6.59693 21.7627 6.51905 21.9346 6.34717L22.1127 6.16905Z"></path></g></svg></span>
+  
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">博客</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="/hexo-docs/notebooks/" title="笔记">
+  
+  <span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" fill-rule="evenodd" d="M14.25 4.48v3.057c0 .111 0 .27.02.406a.94.94 0 0 0 .445.683a.96.96 0 0 0 .783.072c.13-.04.272-.108.378-.159L17 8.005l1.124.534c.106.05.248.119.378.16a.96.96 0 0 0 .783-.073a.94.94 0 0 0 .444-.683c.021-.136.021-.295.021-.406V3.031q.17-.008.332-.013C21.154 2.98 22 3.86 22 4.933v11.21c0 1.112-.906 2.01-2.015 2.08c-.97.06-2.108.179-2.985.41c-1.082.286-1.99 1.068-3.373 1.436c-.626.167-1.324.257-1.627.323V5.174c.32-.079 1.382-.203 1.674-.371q.277-.162.576-.323m5.478 8.338a.75.75 0 0 1-.546.91l-4 1a.75.75 0 0 1-.364-1.456l4-1a.75.75 0 0 1 .91.546" clip-rule="evenodd"></path><path fill="currentColor" d="M18.25 3.151c-.62.073-1.23.18-1.75.336a8 8 0 0 0-.75.27v3.182l.75-.356l.008-.005a1.1 1.1 0 0 1 .492-.13q.071 0 .138.01c.175.029.315.1.354.12l.009.005l.749.356z"></path><path fill="currentColor" d="M12 5.214c-.334-.064-1.057-.161-1.718-.339C8.938 4.515 8.05 3.765 7 3.487c-.887-.234-2.041-.352-3.018-.412C2.886 3.007 2 3.9 2 4.998v11.146c0 1.11.906 2.01 2.015 2.079c.97.06 2.108.179 2.985.41c.486.129 1.216.431 1.873.726c1.005.451 2.052.797 3.127 1.034z" opacity=".5"></path><path fill="currentColor" d="M4.273 12.818a.75.75 0 0 1 .91-.545l4 1a.75.75 0 1 1-.365 1.455l-4-1a.75.75 0 0 1-.545-.91m.909-4.545a.75.75 0 1 0-.364 1.455l4 1a.75.75 0 0 0 .364-1.455z"></path></svg></span>
+  
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">笔记</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="/hexo-docs/memo/" title="备忘录">
+  
+  <span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="m12 16.068l-3.771 3.905c-.54.559-.81.839-1.04.935c-.52.22-1.099.032-1.373-.448c-.12-.21-.158-.59-.232-1.35c-.043-.43-.064-.644-.128-.824a1.43 1.43 0 0 0-.835-.864c-.173-.067-.38-.089-.795-.133c-.734-.077-1.101-.116-1.305-.24c-.463-.284-.646-.883-.433-1.422c.094-.237.364-.517.904-1.076L5.456 12l1.238-1.238zl5.306-5.306L18.544 12l2.464 2.55c.54.56.81.84.904 1.076c.213.54.03 1.139-.433 1.423c-.204.124-.57.163-1.305.24c-.414.044-.622.066-.795.133c-.389.149-.69.462-.835.864c-.064.18-.085.394-.128.823c-.075.76-.112 1.14-.232 1.351c-.274.48-.853.669-1.374.448c-.228-.096-.498-.376-1.038-.935z" opacity=".5"></path><path fill="currentColor" fill-rule="evenodd" d="M12 16a7 7 0 1 0 0-14a7 7 0 0 0 0 14m0-10c-.284 0-.474.34-.854 1.023l-.098.176c-.108.194-.162.29-.246.354c-.085.064-.19.088-.4.135l-.19.044c-.738.167-1.107.25-1.195.532s.164.577.667 1.165l.13.152c.143.167.215.25.247.354s.021.215 0 .438l-.02.203c-.076.785-.114 1.178.115 1.352c.23.174.576.015 1.267-.303l.178-.082c.197-.09.295-.135.399-.135s.202.045.399.135l.178.082c.691.319 1.037.477 1.267.303s.191-.567.115-1.352l-.02-.203c-.021-.223-.032-.334 0-.438s.104-.187.247-.354l.13-.152c.503-.588.755-.882.667-1.165c-.088-.282-.457-.365-1.195-.532l-.19-.044c-.21-.047-.315-.07-.4-.135c-.084-.064-.138-.16-.246-.354l-.098-.176C12.474 6.34 12.284 6 12 6" clip-rule="evenodd"></path></svg></span>
+  
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">备忘录</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+</div>
+
+</nav>
+
+</div>
+    <div class="widgets widget-stack widget-stack--leftbar widget-stack--body"><div class="widget-instance widget-instance--recent" data-widget-id="leftbar:1:recent" data-presentation="leftbar">
+
+<widget class="widget-wrapper slide-up recent-widget">
+  
+    <div class="widget-header dis-select">
+      <span class="name">最近更新</span>
+      
+    </div>
+  
+  <div class="widget-body"><div class="ui-collection" data-layout="list" data-variant="nav" data-density="compact">
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="/hexo-docs/2026/12/23/hello-world/" title="Hello World">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">H</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">Hello World</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="/hexo-docs/2026/12/23/%E4%B8%80%E6%AC%A1%E6%95%A3%E6%AD%A5/" title="一次散步">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">一</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">一次散步</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+</div></div>
+  
+</widget>
+
+
+</div></div>
+  </div>
+  <footer class="site-region__footer">
+    
+    <div class="site-region__system ui-collection" data-layout="inline" data-variant="nav" data-density="compact">
+      <div class="site-region__settings"><div class="widget-instance widget-instance--settings" data-widget-id="leftbar:fixed:settings" data-presentation="leftbar" data-leftbar-rail="">
+<a class="settings-widget ui-collection__item ui-interactive card-hover card-hover--spotlight" href="/hexo-docs/settings/" data-profile-provider="" data-profile-identity-enabled="false" data-profile-fallback-avatar="https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/avatar/round/3442075.svg" data-settings-placement="leftbar" data-settings-label="设置" aria-label="设置" title="设置">
+  <span class="settings-widget__avatar" aria-hidden="true">
+    <span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><path fill-rule="evenodd" d="M12.4277 2C11.3139 2 10.2995 2.6007 8.27081 3.80211L7.58466 4.20846C5.55594 5.40987 4.54158 6.01057 3.98466 7C3.42773 7.98943 3.42773 9.19084 3.42773 11.5937V12.4063C3.42773 14.8092 3.42773 16.0106 3.98466 17C4.54158 17.9894 5.55594 18.5901 7.58466 19.7915L8.27081 20.1979C10.2995 21.3993 11.3139 22 12.4277 22C13.5416 22 14.5559 21.3993 16.5847 20.1979L17.2708 19.7915C19.2995 18.5901 20.3139 17.9894 20.8708 17C21.4277 16.0106 21.4277 14.8092 21.4277 12.4063V11.5937C21.4277 9.19084 21.4277 7.98943 20.8708 7C20.3139 6.01057 19.2995 5.40987 17.2708 4.20846L16.5847 3.80211C14.5559 2.6007 13.5416 2 12.4277 2Z" clip-rule="evenodd" opacity=".5"></path><path d="M12.4277 8.25C10.3567 8.25 8.67773 9.92893 8.67773 12C8.67773 14.0711 10.3567 15.75 12.4277 15.75C14.4988 15.75 16.1777 14.0711 16.1777 12C16.1777 9.92893 14.4988 8.25 12.4277 8.25Z"></path></g></svg></span>
+  </span>
+  <span class="settings-widget__name ui-collection__title">设置</span>
+</a>
+</div></div>
+      <button type="button" class="leftbar-state-toggle ui-collection__item ui-interactive card-hover card-hover--spotlight is-icon-only" aria-label="Collapse leftbar" aria-expanded="true" data-shell-action="toggle-leftbar"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3.172 4.172C2 5.343 2 7.229 2 11v2c0 3.771 0 5.657 1.172 6.828S6.229 21 10 21h5V3h-5C6.229 3 4.343 3 3.172 4.172" clip-rule="evenodd" opacity=".5"></path><path fill="currentColor" d="M5.5 9.25a.75.75 0 0 0 0 1.5h6a.75.75 0 0 0 0-1.5zm1 4a.75.75 0 0 0 0 1.5h4a.75.75 0 0 0 0-1.5zM22 13v-2c0-3.771 0-5.657-1.172-6.828c-.974-.975-3.192-1.139-5.828-1.166v17.988c2.636-.027 4.854-.191 5.828-1.166C22 18.657 22 16.771 22 13"></path></svg></span></button>
+    </div>
+  </footer></div></div></aside>
+<main data-stellar-runtime-region="" class="site-main" id="main">
+
+
+<div class="article-banner-wrap slide-up"><div class="article banner top">
+  <div class="content">
+    
+    <div class="top bread-nav footnote"><div class="top-row"><div class="left" id="breadcrumb"><a class="cap breadcrumb" href="/hexo-docs/hexo-docs/">主页</a>
+<span class="sep"></span><a class="cap breadcrumb" id="menu" href="/hexo-docs/wiki/">文档</a><span class="sep"></span><a class="cap breadcrumb" id="proj" href="/hexo-docs/wiki/java/" data-stellar-navigation="">Java 知识库</a>
+</div></div><div class="meta-row">
+<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-24T06:29:05.000Z">2026-12-24</time></span></div>
+</div></div>
+    
+    <div class="bottom only-title">
+      
+      <div class="text-area">
+        <h1 class="text title"><span>Java 知识库</span></h1>
+        
+      </div>
+    </div>
+    
+  </div>
+  </div></div>
+<article class="md-text content slide-up"><h2 id="安装"><a href="#安装" class="headerlink" title="安装" data-stellar-navigation=""></a>安装</h2><p>使用<code>homebrew</code>安装<code>SDKMAN</code><strong>控制j</strong>ava版本</p>
+<p><strong>初始化</strong>sdkman</p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">curl <span class="attr">-s</span> <span class="string">"https://get.sdkman.io"</span> | bash</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>验证事都安装成功</strong></p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sdk version</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>查看可安装的JDK版本</strong></p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sdk list java</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>安装21版本</strong></p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 推荐 Java 21 LTS</span></span><br><span class="line">sdk install java 21.0.13.1.2-amzn</span><br><span class="line"></span><br><span class="line"><span class="comment"># 或者 Java 17 LTS</span></span><br><span class="line">sdk install java 17.0.21.1.2-amzn</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>查看当前使用的java版本</strong></p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sdk current java</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>设置默认版本</strong></p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sdk default java 21.0.13.1.2-amzn</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>切换java版本</strong></p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sdk use java 21全称(或者输入21按tab补全)</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>查看版本</strong></p>
+<p>java是高级语言，计算机底层硬件不能识别这些语言，必须先通过<strong>javac编译工具</strong>进行翻译，然后通过j<strong>ava执行工具执行</strong>才可以驱动机器干活</p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">## 查看是否安装成功</span></span><br><span class="line">javac </span><br><span class="line"></span><br><span class="line"><span class="comment">## 查看版本</span></span><br><span class="line">javac <span class="attr">-version</span></span><br></pre></td></tr></tbody></table></figure>
+<p><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="/hexo-docs/images/JDK.jpg" alt="Java 数据类型" onerror="this.onerror=null;this.src=&quot;/hexo-docs/images/stellar-error.491ee870f4940739.svg&quot;" width="1564" height="1262" data-stellar-image-dimensions="true" data-stellar-image-color="{&quot;size&quot;:64,&quot;hsla&quot;:[89.2227,10.703,89.569,1]}" data-stellar-image-source="/hexo-docs/images/JDK.jpg"></p>
+<ul>
+<li>JVM：java虚拟机，真正运行java程序的地方</li>
+<li>核心类库：java自己写好的程序，给程序员自己的程序调用的</li>
+<li>JRE：java的运行环境</li>
+<li>JDK：java开发工具（包括上面所有）</li>
+</ul>
+<p>新版本的jdk会帮我门配置path，旧版本不会</p>
+<p>windows版本要配置path路径（\bin）方便让我们在任何地方使用 java,JAVA_HOME是告诉操作系统java的地址（\bin的上一层）</p>
+<h2 id="命令行执行-java文件"><a href="#命令行执行-java文件" class="headerlink" title="命令行执行.java文件" data-stellar-navigation=""></a>命令行执行.java文件</h2><p><strong>1. <code>javac</code> 编译</strong></p>
+<p>bash</p>
+<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">javac Hello.java</span><br></pre></td></tr></tbody></table></figure>
+
+<p>生成 <code>Hello.class</code>。</p>
+<p><strong>2. <code>java</code> 执行</strong></p>
+<p>bash</p>
+<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">java Hello</span><br></pre></td></tr></tbody></table></figure>
+
+<p>注意写的是<strong>类名</strong> <code>Hello</code>，不是 <code>Hello.class</code>，也不带 <code>.java</code>。</p>
+<p><strong>3. <code>javap</code> 反汇编</strong></p>
+<p>bash</p>
+<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">javap Hello.class</span><br><span class="line"># 或</span><br><span class="line">javap -c Hello.class   # 显示字节码指令</span><br><span class="line">javap -p Hello.class   # 显示 private 成员</span><br></pre></td></tr></tbody></table></figure>
+
+<p>它把 <code>.class</code> 里的字节码反汇编成可读的指令/签名，<strong>不是把字节码还原成 Java 源码</strong>。</p>
+<h2 id="idea安装与破解"><a href="#idea安装与破解" class="headerlink" title="idea安装与破解" data-stellar-navigation=""></a>idea安装与破解</h2><p>这里安装包<br><a href="/hexo-docs/downloadBag/jetbrains-crack-toolbox_2.3.0_universal.dmg" download="" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>下载安装包</a></p>
+<h2 id="ASCII码表"><a href="#ASCII码表" class="headerlink" title="ASCII码表" data-stellar-navigation=""></a>ASCII码表</h2><p>ASCII（American Standard Code for Information Interchange）用 0~127 表示 128 个字符：</p>
+<div class="md-table-scroll"><table>
+<thead>
+<tr>
+<th><strong>范围</strong></th>
+<th><strong>内容</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0~31</td>
+<td>控制字符（换行 <code>\n</code>=10、回车 <code>\r</code>=13、制表 <code>\t</code>=9 等）</td>
+</tr>
+<tr>
+<td>32</td>
+<td>空格 <code>' '</code></td>
+</tr>
+<tr>
+<td>48~57</td>
+<td>数字 <code>'0'</code>~`’9’`</td>
+</tr>
+<tr>
+<td>65~90</td>
+<td>大写字母 <code>'A'</code>~`’Z’`</td>
+</tr>
+<tr>
+<td>97~122</td>
+<td>小写字母 <code>'a'</code>~`’z’`</td>
+</tr>
+<tr>
+<td>其余</td>
+<td>标点符号、运算符等</td>
+</tr>
+</tbody></table></div>
+<h2 id="java数据类型"><a href="#java数据类型" class="headerlink" title="java数据类型" data-stellar-navigation=""></a>java数据类型</h2><p>分为基本数据类型和引用数据类型。</p>
+<p><strong>基本数据类型：</strong></p>
+<p><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="/hexo-docs/images/java%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B.jpg" alt="Java 数据类型" onerror="this.onerror=null;this.src=&quot;/hexo-docs/images/stellar-error.491ee870f4940739.svg&quot;" width="2824" height="1124" data-stellar-image-dimensions="true" data-stellar-image-color="{&quot;size&quot;:64,&quot;hsla&quot;:[200.1103,37.3993,83.0732,1]}" data-stellar-image-source="/hexo-docs/images/java%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B.jpg"></p>
+<p><strong>引用数据类型</strong></p>
+<ul>
+<li>字符串</li>
+</ul>
+<h2 id="方法"><a href="#方法" class="headerlink" title="方法" data-stellar-navigation=""></a>方法</h2><figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 修饰符 返回值类型 方法名（形参列表）{</span></span><br><span class="line"><span class="comment">// 	方法代码（需要执行的功能代码）；</span></span><br><span class="line"><span class="comment">// 	return 返回值；</span></span><br><span class="line"><span class="comment">// }</span></span><br><span class="line"></span><br><span class="line"> <span class="comment">/*</span></span><br><span class="line"><span class="comment">   * 修饰符： public static</span></span><br><span class="line"><span class="comment">   * 返回值类型： void</span></span><br><span class="line"><span class="comment">   * 方法名： print3HelloWorld</span></span><br><span class="line"><span class="comment">   * 参数列表： 无</span></span><br><span class="line"><span class="comment">   * */</span></span><br><span class="line">  <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">print3HelloWorld</span><span class="params">()</span>{</span><br><span class="line">      System.out.println(<span class="string">"hello world!"</span>);</span><br><span class="line">      System.out.println(<span class="string">"hello world!"</span>);</span><br><span class="line">      System.out.println(<span class="string">"hello world!"</span>);</span><br><span class="line">  }</span><br></pre></td></tr></tbody></table></figure>
+
+<h3 id="方法重载"><a href="#方法重载" class="headerlink" title="方法重载" data-stellar-navigation=""></a>方法重载</h3><p>方法重载只关心方法名称相同，形参列表不同（类型不同，个数不同，顺序不同），其他无所谓</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">print3HelloWorld</span><span class="params">(String name)</span>{</span><br><span class="line">    System.out.println(<span class="string">"hello "</span>+name+<span class="string">"!"</span>);</span><br><span class="line">    System.out.println(<span class="string">"hello "</span>+name+<span class="string">"!"</span>);</span><br><span class="line">    System.out.println(<span class="string">"hello "</span>+name+<span class="string">"!"</span>);</span><br><span class="line">}</span><br><span class="line"><span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">print3HelloWorld</span><span class="params">(String name,<span class="type">int</span> age)</span>{</span><br><span class="line">    System.out.println(<span class="string">"hello "</span>+name+<span class="string">" , your age is "</span>+age+<span class="string">"!"</span>);</span><br><span class="line">    System.out.println(<span class="string">"hello "</span>+name+<span class="string">" , your age is "</span>+age+<span class="string">"!"</span>);</span><br><span class="line">    System.out.println(<span class="string">"hello "</span>+name+<span class="string">" , your age is "</span>+age+<span class="string">"!"</span>);</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<h2 id="类型转换"><a href="#类型转换" class="headerlink" title="类型转换" data-stellar-navigation=""></a>类型转换</h2><p><strong>自动类型转换：</strong></p>
+<p>类型范围小的变量，可以直接赋值给类型范围大的变量</p>
+<figure class="highlight text"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">byte → short → int → long → float → double</span><br><span class="line">              ↑</span><br><span class="line">            char</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>强制类型转换：</strong></p>
+<figure class="highlight text"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">目标类型 变量名 = (目标类型) 源变量;</span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">double</span> <span class="variable">d</span> <span class="operator">=</span> <span class="number">3.99</span>;</span><br><span class="line"><span class="type">int</span> <span class="variable">i</span> <span class="operator">=</span> (<span class="type">int</span>) d;          <span class="comment">// 3，小数部分直接截断，不四舍五入</span></span><br><span class="line"></span><br><span class="line"><span class="type">long</span> <span class="variable">l</span> <span class="operator">=</span> <span class="number">1000L</span>;</span><br><span class="line"><span class="type">int</span> <span class="variable">i2</span> <span class="operator">=</span> (<span class="type">int</span>) l;         <span class="comment">// 1000</span></span><br><span class="line"></span><br><span class="line"><span class="type">int</span> <span class="variable">big</span> <span class="operator">=</span> <span class="number">300</span>;</span><br><span class="line"><span class="type">byte</span> <span class="variable">b</span> <span class="operator">=</span> (<span class="type">byte</span>) big;      <span class="comment">// 44，溢出（300 超出 byte 范围，按模截断）</span></span><br></pre></td></tr></tbody></table></figure>
+
+<ul>
+<li><strong>自动提升（小→大）</strong>：<code>int i = 10; long l = i;</code> 不需要强转。</li>
+<li><strong>强制转换（大→小）</strong>：<code>long l = 100L; int i = (int) l;</code> 需要强转。</li>
+</ul>
+<h3 id="常见转换规则"><a href="#常见转换规则" class="headerlink" title="常见转换规则" data-stellar-navigation=""></a><strong>常见转换规则</strong></h3><p>强制转换可能造成数据（丢失）溢出，浮点型转成整型，直接丢失小数部分，保留整数部分返回。</p>
+<div class="md-table-scroll"><table>
+<thead>
+<tr>
+<th><strong>转换</strong></th>
+<th><strong>结果</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>double/float → int/long</code></td>
+<td>截断小数部分，不需要四舍五入</td>
+</tr>
+<tr>
+<td><code>int → byte/short</code></td>
+<td>超出范围时按低位截断（溢出）</td>
+</tr>
+<tr>
+<td><code>char → int</code></td>
+<td>得到 Unicode 码值</td>
+</tr>
+<tr>
+<td><code>int → char</code></td>
+<td>得到对应字符（需在 char 范围）</td>
+</tr>
+<tr>
+<td><code>boolean</code></td>
+<td><strong>不能</strong>与任何数值类型互转</td>
+</tr>
+</tbody></table></div>
+<h2 id="表达式的自动类型提升"><a href="#表达式的自动类型提升" class="headerlink" title="表达式的自动类型提升" data-stellar-navigation=""></a>表达式的自动类型提升</h2><ul>
+<li>在表达式中，小范围类型的变量，会自动转换成表达式中较大范围的类型，再参与运算。</li>
+</ul>
+<figure class="highlight text"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">**byte、short、char** → int → long → float → double</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>注意事项：</strong></p>
+<ul>
+<li>表达式的最终结果类型由表达式的最高类型决定</li>
+<li>在表达式中，byte、short、char是直接转换成int类型参与运算的。</li>
+</ul>
+<h2 id="switch注意事项"><a href="#switch注意事项" class="headerlink" title="switch注意事项" data-stellar-navigation=""></a>switch注意事项</h2><p>表达式类型只能是byte、short、int、String不支持double、float、long</p>
+<h2 id="clas类"><a href="#clas类" class="headerlink" title="clas类" data-stellar-navigation=""></a>clas类</h2><h3 id="javabean实体类"><a href="#javabean实体类" class="headerlink" title="javabean实体类" data-stellar-navigation=""></a>javabean实体类</h3><p>什么是<strong>实体类？</strong></p>
+<p><strong>要求一：</strong> 类中的成员变量全部是由，并提供public修饰的getter和setter方法</p>
+<p>**要求二：**类中需要提供一个无参数构造器，有参数构造器可选。</p>
+<p><strong>实体类的基本作用？</strong></p>
+<p>创建它的对象，存取数据（封装数据）。</p>
+<p><strong>实体类有啥应用场景？</strong></p>
+<p>实体类的对象只负责数据存取，而对数据的业务处理交给其他类的对象来完成，以实现数据和数据业务处理相分离。</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line"><span class="comment">// 数据对象</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Student</span> {</span><br><span class="line">    <span class="keyword">private</span> String name;</span><br><span class="line">    <span class="keyword">private</span> <span class="type">int</span> age;</span><br><span class="line">    <span class="keyword">private</span> <span class="type">double</span> chinese;</span><br><span class="line">    <span class="keyword">private</span> <span class="type">double</span> math;</span><br><span class="line"></span><br><span class="line">   <span class="comment">// getter 和 setter 方法</span></span><br><span class="line">}</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">StudentOperator</span> {</span><br><span class="line">    <span class="keyword">private</span> Student s;</span><br><span class="line">	   <span class="type">public</span> <span class="title function_">StudentOperator</span><span class="params">(Student s)</span>{</span><br><span class="line">		   <span class="built_in">this</span>.s = s;</span><br><span class="line">	   }</span><br><span class="line">	   </span><br><span class="line">	   <span class="comment">// 打印总成绩方法</span></span><br><span class="line">	   <span class="comment">// 打印平均成绩方法</span></span><br><span class="line">}</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+
+<h3 id="构造器"><a href="#构造器" class="headerlink" title="构造器" data-stellar-navigation=""></a>构造器</h3><p>构造器：是一种特殊方法，不能写返回值类型，名称必须是类名，就是构造器。、</p>
+<p>构造器的作用：创建对象的时候，对象会立即自动去调用构造器，对对象的成员变量进行初始化</p>
+<p>构造器的分类：</p>
+<ul>
+<li>无参数构造器：默认的构造器，如果没有定义任何构造器，编译器会自动提供一个无参数构造器</li>
+<li>有参数构造器：需要自己定义，有参数构造器可以重载</li>
+</ul>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Student</span> {</span><br><span class="line">    <span class="comment">/*</span></span><br><span class="line"><span class="comment">        构造器：是一种特殊方法，不能写返回值类型，名称必须是类名，就是构造器</span></span><br><span class="line"><span class="comment">        构造器的作用：创建对象的时候，对象会立即自动去调用构造器，对对象的成员变量进行初始化</span></span><br><span class="line"><span class="comment">        构造器的分类：</span></span><br><span class="line"><span class="comment">            无参数构造器：默认的构造器，如果没有定义任何构造器，编译器会自动提供一个无参数构造器</span></span><br><span class="line"><span class="comment">            有参数构造器：需要自己定义，有参数构造器可以重载</span></span><br><span class="line"><span class="comment">     */</span></span><br><span class="line">    <span class="type">public</span> <span class="title function_">Student</span><span class="params">()</span> {</span><br><span class="line">        System.out.println(<span class="string">"无参数构造器"</span>);</span><br><span class="line">    }</span><br><span class="line">    <span class="comment">// 重载</span></span><br><span class="line">    <span class="type">public</span> <span class="title function_">Student</span><span class="params">(String name)</span> {</span><br><span class="line">        System.out.println(<span class="string">" you参数构造器"</span> + name);</span><br><span class="line">    }</span><br><span class="line">    <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">print</span><span class="params">()</span>{</span><br><span class="line">        <span class="comment">/*</span></span><br><span class="line"><span class="comment">            this 是一个变量，用在方法中，用于拿到当前对象</span></span><br><span class="line"><span class="comment">            哪个对象调用这个方法，this就指向哪个对象</span></span><br><span class="line"><span class="comment">            this主要用来解决：变量名称冲突问题</span></span><br><span class="line"><span class="comment">        */</span></span><br><span class="line">        <span class="comment">// 这个this是这个对象的地址</span></span><br><span class="line">        System.out.println(<span class="built_in">this</span>);</span><br><span class="line">    }</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<ul>
+<li><p>静态变量（类变量）</p>
+<p>静态变量的定义方式是在类中使用 <strong>static</strong> 关键字修饰变量，通常也称为类变量.</p>
+</li>
+</ul>
+<h3 id="static关键字"><a href="#static关键字" class="headerlink" title="static关键字" data-stellar-navigation=""></a>static关键字</h3><p>叫静态，可以修饰成员变量、成员方法。</p>
+<p><strong>成员变量按照有无static修饰分为两种：</strong></p>
+<ul>
+<li><p>静态变量（类变量）</p>
+<p>属于类，在计算机里只有一份，会被类的全部对象共享</p>
+<p><code>类名.静态变量</code> 推荐使用，<code>对象名.静态变量</code> 可以但是不推荐使用。</p>
+</li>
+<li><p>实例变量（对象的变量）</p>
+<p>属于每个对象（实例）的。<code>对象名.实例变量</code></p>
+</li>
+</ul>
+<p><strong>同一个类中访问静态成员可以省略类名不写</strong></p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">User</span> {</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">int</span> <span class="variable">count</span> <span class="operator">=</span> <span class="number">0</span>;</span><br><span class="line">    <span class="type">public</span> <span class="title function_">User</span><span class="params">()</span>{</span><br><span class="line">        <span class="comment">// User.count++; 等同与count++ 同一个类中访问静态成员可以省略类名不写</span></span><br><span class="line">        count++;</span><br><span class="line">    }</span><br><span class="line">}</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>成员方法的分类：</strong></p>
+<ul>
+<li><p>静态方法：有static修饰的成员方法，属于类</p>
+<p><code>类名.静态变量</code> 推荐使用，<code>对象名.静态变量</code> 可以但是不推荐使用。</p>
+</li>
+<li><p>实例方法：无static修饰的成员方法，属于对象。</p>
+</li>
+</ul>
+<p>如果这个方法只是为了做一个功能且不需要访问对象的数据，这个方法直接定义为静态方法。</p>
+<p>如果这个方法是对象的行为，需要访问对象的数据，这个方法必须定义为实例方法。</p>
+<p>工具类没有创建对象的需求，建议将工具类的构造器进行私有。</p>
+<p><strong>注意事项：</strong></p>
+<ul>
+<li>静态方法中可以直接访问静态成员，不可以直接访问实例成员。</li>
+<li>实例方法中既可以直接访问静态成员，也可以直接访问实例成员。</li>
+<li>实例方法中可以出现this关键字，静态方法中不可以出现this关键字。</li>
+</ul>
+<h2 id="封装"><a href="#封装" class="headerlink" title="封装" data-stellar-navigation=""></a>封装</h2><p>面向对象的三大特征：封装、继承、多态。</p>
+<p>类就是一种封装</p>
+<p>封装的设计要求：<strong>合理隐藏、合理暴露。</strong></p>
+<p>如何隐藏：使用private 关键字（私有，隐藏）修饰成员变量，就只能在本类中直接被访问，其他任何地方不能直接访问。</p>
+<p>如何暴露：使用public修饰（公开）的get和set方法合理暴露成员变量的取值和赋值</p>
+<h2 id="继承"><a href="#继承" class="headerlink" title="继承" data-stellar-navigation=""></a>继承</h2><p>什么是**继承？**Java中提供了一个关键字extends，用这个关键字，可以让一个类和另一个类建立起父子关系。</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// A类称为父类（基类 或 超类）</span></span><br><span class="line"><span class="comment">// B类称为子类（派生类）</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">B</span> <span class="keyword">extends</span> <span class="title class_">A</span> {</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>子类可以继承什么？</strong></p>
+<ul>
+<li>子类能继承父类的非私有成员（成员变量、成员方法）</li>
+</ul>
+<p><strong>继承后对象的创建</strong></p>
+<ul>
+<li>子类的对象是由子类、父类共同完成的。</li>
+</ul>
+<p><strong>继承的好处？</strong></p>
+<p>代码复用、减少冗余代码</p>
+<p><strong>继承的特点？</strong></p>
+<ul>
+<li><p>单继承 —— Java是单继承模式：一个类只能继承一个直接父类。</p>
+</li>
+<li><p>多层继承 —— Java不支持多继承，但支持多层继承。A继承B，B又继承C</p>
+</li>
+<li><p>祖宗类 —— Java中所有的类都是Object类的子类</p>
+<p>Java中所有的类，要么直接继承了Object，要么默认继承了Object，要么间接继承了Object。因此，Object是所有类的祖宗类。</p>
+</li>
+<li><p>就近原则 —— 优先访问自己类中，自己类中没有才会访问父类。</p>
+<p>如果子父类中，出现了重名的成员，会优先使用子类的，如果此时一定要在子类中使用父类的怎么办？</p>
+<p>可以通过super关键字，指定访问父类的成员。<code>super.父类成员变量/父类成员方法</code></p>
+</li>
+</ul>
+<h3 id="子类构造器特点"><a href="#子类构造器特点" class="headerlink" title="子类构造器特点" data-stellar-navigation=""></a>子类构造器特点</h3><ul>
+<li><p>子类的全部构造器，必须会先调用父类的构造器，再执行自己。</p>
+<p>默认情况下，子类全部构造器的第一行代码都是<code>super()</code> ，（写不写都有），他会调用父类的无参数构造器。</p>
+<p>如果父类没有无参数构造器，则我们必须在子类构造器的第一行手写<code>super(…)</code> ,指定调用父类的有参数构造器。</p>
+</li>
+</ul>
+<p><strong>this调用兄弟构造器</strong></p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Student</span> {</span><br><span class="line">    <span class="keyword">private</span> String name;</span><br><span class="line">    <span class="keyword">private</span> <span class="type">int</span> age;</span><br><span class="line">    <span class="keyword">private</span> <span class="type">double</span> chinese;</span><br><span class="line">    <span class="keyword">private</span> <span class="type">double</span> math;</span><br><span class="line">    </span><br><span class="line">    <span class="type">public</span> <span class="title function_">Student</span><span class="params">(<span class="type">double</span> math, <span class="type">double</span> chinese, <span class="type">int</span> age)</span> {</span><br><span class="line">        <span class="comment">// 通过this调用兄弟构造器</span></span><br><span class="line">        <span class="built_in">this</span>(math,chinese,age, <span class="string">"张三"</span>);</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">    <span class="type">public</span> <span class="title function_">Student</span><span class="params">(<span class="type">double</span> math, <span class="type">double</span> chinese, <span class="type">int</span> age, String name)</span> {</span><br><span class="line">        <span class="built_in">this</span>.math = math;</span><br><span class="line">        <span class="built_in">this</span>.chinese = chinese;</span><br><span class="line">        <span class="built_in">this</span>.age = age;</span><br><span class="line">        <span class="built_in">this</span>.name = name;</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">    <span class="comment">// getter 和 setter ...</span></span><br><span class="line"></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>this和super必须卸载构造器的第一行，并且两者不能同时出现。</strong></p>
+<h3 id="方法重写"><a href="#方法重写" class="headerlink" title="方法重写" data-stellar-navigation=""></a>方法重写</h3><p>当子类觉得父类中某个方法不好用，或者无法满足自己的需求时，子类可以重写一个方法名称、参数列表一样的方法，去覆盖父类的这个方法，这就是方法重写。</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">Cat</span> <span class="keyword">extends</span> <span class="title class_">Animal</span>{</span><br><span class="line">    <span class="meta">@Override</span> <span class="comment">// 方法重写的校验注解（标志）要求方法名称和形参列表必须和被重写方法一致，否则会报错,更安全，可读性高，更优雅</span></span><br><span class="line">    <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">cry</span><span class="params">()</span> {</span><br><span class="line">        System.out.println(<span class="string">"喵喵喵"</span>);</span><br><span class="line">    }</span><br><span class="line">}</span><br><span class="line"><span class="keyword">class</span> <span class="title class_">Animal</span>{</span><br><span class="line">    <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">cry</span><span class="params">()</span>{</span><br><span class="line">        System.out.println(<span class="string">"动物会叫"</span>);</span><br><span class="line">    }</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>记得使用@override用来标志方法重写。</strong></p>
+<p><strong>方法重写的其他注意事项：</strong></p>
+<ul>
+<li>子类重写父类方法时，访问权限必须大于或者等于父类该方法的权限（public &gt; protected &gt; 缺省）</li>
+<li>重写的方法返回值类型，必须与被重写方法的返回值类型一样，或者范围更小。</li>
+<li>私有方法、静态方法不能被重写，如果重写会报错的。因为静态方法属于类自己的。</li>
+</ul>
+<p><strong>方法重写在开发中的常见应用场景：</strong></p>
+<ul>
+<li><p>子类重写Object类的toString()方法，以便返回对象的内容。Object.toString()会返回对象的地址信息。</p>
+<p>直接输出对象，默认会调用Object的toString方法（可以省略不写toSring的代码），<br>返回地址信息。</p>
+<p>所以开发中一般会重写Object.toString方法，以便输出对象时，默认就近调用子类重写的toString方法返回对象的内容。</p>
+  <figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">Student</span> <span class="variable">s</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"张三"</span>,<span class="number">18</span>,<span class="string">"男"</span>);</span><br><span class="line"><span class="comment">// System.out.println(s); // 等同于 System.out.println(s.toString());</span></span><br><span class="line"><span class="comment">// 直接输出对象，默认会调用Object的toString方法（可以省略不写toSring的代码），</span></span><br><span class="line"><span class="comment">// 返回地址信息</span></span><br><span class="line"><span class="comment">// 所以开发中一般会重写Object.toString方法，以便输出对象时，默认就近调用子类</span></span><br><span class="line"><span class="comment">// 重写的toString方法返回对象的内容</span></span><br></pre></td></tr></tbody></table></figure></li>
+</ul>
+<h2 id="多态"><a href="#多态" class="headerlink" title="多态" data-stellar-navigation=""></a>多态</h2><p><strong>什么是多态？</strong></p>
+<p>多态是在<strong>继承/实现</strong>情况下的一种现象，表现为：对象多态、行为多态。</p>
+<p><strong>多态的前提？</strong></p>
+<ul>
+<li>有继承/实现关系</li>
+<li>存在父类引用子类对象</li>
+<li>存在方法重写</li>
+</ul>
+<p><strong>多态的一个注意事项：</strong></p>
+<p>多态是对象、行为的多态，Java中的属性（成员变量）不谈多态。</p>
+<p>方法： 编译看左边，运行看右边</p>
+<p>属性： 编译看左边，运行也看左边</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line"> <span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">TestDuoTaiDemo1</span> {</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> {</span><br><span class="line">        <span class="type">Animal</span> <span class="variable">a1</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Wolf</span>();</span><br><span class="line">        a1.run(); <span class="comment">// 方法： 编译看左边，运行看右边</span></span><br><span class="line">        <span class="comment">// 狼在跑</span></span><br><span class="line">        System.out.println(a1.name); <span class="comment">// 成员变量：编译看左边，运行也看左边</span></span><br><span class="line">        <span class="comment">// 动物</span></span><br><span class="line"></span><br><span class="line">        <span class="type">Animal</span> <span class="variable">a2</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">WuGui</span>();</span><br><span class="line">        a2.run();</span><br><span class="line">        System.out.println(a2.name);</span><br><span class="line">    }</span><br><span class="line">}</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">WuGui</span> <span class="keyword">extends</span> <span class="title class_">Animal</span>{</span><br><span class="line">    <span class="type">String</span> <span class="variable">name</span> <span class="operator">=</span><span class="string">"乌龟"</span>;</span><br><span class="line">    <span class="meta">@Override</span></span><br><span class="line">    <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">run</span><span class="params">()</span>{</span><br><span class="line">        System.out.println(<span class="string">"乌龟爬"</span>);</span><br><span class="line">    }</span><br><span class="line">}</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Animal</span> {</span><br><span class="line">    <span class="type">String</span> <span class="variable">name</span> <span class="operator">=</span><span class="string">"动物"</span>;</span><br><span class="line">    <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">run</span><span class="params">()</span>{</span><br><span class="line">        System.out.println(<span class="string">"动物会跑..."</span>);</span><br><span class="line">    }</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Wolf</span> <span class="keyword">extends</span> <span class="title class_">Animal</span>{</span><br><span class="line">    <span class="type">String</span> <span class="variable">name</span> <span class="operator">=</span><span class="string">"狼"</span>;</span><br><span class="line"></span><br><span class="line">    <span class="meta">@Override</span></span><br><span class="line">    <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">run</span><span class="params">()</span> {</span><br><span class="line">        System.out.println(<span class="string">"狼在跑"</span>);</span><br><span class="line">    }</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>多态的优点？</strong></p>
+<ul>
+<li>在多态形式下，右边对象（比如Wolf）是解耦合的，更便于扩展和维护。</li>
+<li>定义方法时，使用父类类型的形参，可以接收一切子类对象，扩展性更强，更便利。</li>
+</ul>
+<p><strong>多态的问题？</strong></p>
+<p>多态下不能使用子类的独有功能。</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">TestDuoTaiDemo1</span> {</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> {</span><br><span class="line">        <span class="type">Animal</span> <span class="variable">a1</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Wolf</span>();</span><br><span class="line">        a1.run(); <span class="comment">// 方法： 编译看左边，运行看右边</span></span><br><span class="line">        <span class="comment">// 狼在跑</span></span><br><span class="line">        System.out.println(a1.name); <span class="comment">// 成员变量：编译看左边，运行也看左边</span></span><br><span class="line">        <span class="comment">// 动物</span></span><br><span class="line"></span><br><span class="line">        <span class="type">Animal</span> <span class="variable">a2</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">WuGui</span>();</span><br><span class="line">        a2.run();</span><br><span class="line">        System.out.println(a2.name);</span><br><span class="line"></span><br><span class="line">        <span class="type">Wolf</span> <span class="variable">a3</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Wolf</span>();</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">    <span class="comment">// Animal 形参可以接收 Wolf还有WuGui,即可以接收 a1 a2 a3</span></span><br><span class="line">    <span class="keyword">public</span>  <span class="keyword">static</span>  <span class="type">void</span>  <span class="title function_">go</span><span class="params">(Animal a)</span>{</span><br><span class="line">        a.run();</span><br><span class="line">    }</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<h3 id="多态下的类型转换"><a href="#多态下的类型转换" class="headerlink" title="多态下的类型转换" data-stellar-navigation=""></a>多态下的类型转换</h3><ul>
+<li>自动类型转换：父类 变量名 = new 子类();</li>
+<li>强制类型转换：子类 变量名 = （子类）父类变量</li>
+</ul>
+<p><strong>强制类型转换的一个注意事项：</strong></p>
+<ul>
+<li><p>存在<strong>继承/实现</strong>关系就可以在编译阶段进行强制类型转换，编译阶段不会报错。</p>
+</li>
+<li><p>运行时，如果发现对象的真实类型与强转后的类型不同，就会报**类型转换异常（classcastException）**的错误出来</p>
+  <figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">People</span> <span class="variable">p</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Teacher</span>();</span><br><span class="line"><span class="type">Student</span> <span class="variable">s</span> <span class="operator">=</span> (Student) p;<span class="comment">// java.lang.ClassCastException</span></span><br><span class="line"><span class="comment">// 编译时不会报错，运行时会报错</span></span><br></pre></td></tr></tbody></table></figure></li>
+</ul>
+<p><strong>强转前，Java建议：</strong></p>
+<p>使用instanceof关键字，判断当前对象的真实类型，再进行强制转换</p>
+<p>比如**<code>p instanceof Student</code>**</p>
+<h2 id="lombok技术"><a href="#lombok技术" class="headerlink" title="lombok技术" data-stellar-navigation=""></a>lombok技术</h2><p>首先输入@Data然后alt + enter 会有一个**Add Lombok to classpath，**自动下载这个依赖。</p>
+<p><strong>然后更改setting配置让其生效：</strong></p>
+<p>Build,Execution,Deployment &gt; Complier &gt; Annotation Processors &gt; Enable Annotation Processing (勾选上)就可以了。</p>
+<p>lombok技术可以实现为类自动添加gettter、setter方法，无参数构造器、toString方法等</p>
+<ul>
+<li><code>@Data</code> 注解可以自动生成getter、setter方法、无参数构造器、toString方法等</li>
+<li><code>@NoArgsConstructor</code> 可以自动生成无参数构造器</li>
+<li><code>@AllArgsConstructor</code> 可以自动生成全参数构造器</li>
+</ul>
+<h2 id="权限修饰符"><a href="#权限修饰符" class="headerlink" title="权限修饰符" data-stellar-navigation=""></a>权限修饰符</h2><p>就是用来限制类中的成员（成员变量、成员方法、构造器）能够被访问的范围。</p>
+<ul>
+<li>private —— 只能本类</li>
+<li>缺省 —— 本类、同一个包中的类</li>
+<li>protected —— 本类、同一个包中的类、子孙类中</li>
+<li>public —— 任意位置</li>
+</ul>
+<p>private &lt; 缺省 &lt; protected &lt; public</p>
+<h2 id="final关键字"><a href="#final关键字" class="headerlink" title="final关键字" data-stellar-navigation=""></a>final关键字</h2><p>final管家逆子是最终的意思，可以修饰：类、变量、方法。</p>
+<ul>
+<li><p>修饰类：该类被称为最终类，特点是不能被继承了。</p>
+</li>
+<li><p>修饰方法：该方法被称为最终方法，特点是不能被重写了。</p>
+</li>
+<li><p>修饰变量：该变量有且仅能被赋值一次。</p>
+<p>变量有哪些？</p>
+<ul>
+<li><p>成员变量</p>
+<ul>
+<li><p>静态成员变量</p>
+<p>final修饰静态变量，这个变量今后被称为常量，可以记住一个固定值，并且程序中不能修改了，通常这个值作为系统的配置信息。</p>
+<p>常量的名称，建议全部大写，过个单词用下划线链接。</p>
+</li>
+<li><p>实例成员变量</p>
+<p>final修饰实例变量，一般没有意思，因为改不了了。</p>
+</li>
+</ul>
+</li>
+<li><p>局部变量</p>
+</li>
+</ul>
+</li>
+</ul>
+<p><strong>final修饰变量的注意事项</strong></p>
+<ul>
+<li>final修饰基本类型的变量，变量存储的<strong>数据</strong>不能被改变。</li>
+<li>final修饰引用类型的变量，变量存储的<strong>地址</strong>不能被改变，但地址所指向对象的内容是可以被改变的。</li>
+</ul>
+<h3 id="常量"><a href="#常量" class="headerlink" title="常量" data-stellar-navigation=""></a>常量</h3><p>使用final static修饰的成员变量被称为常量。</p>
+<p>**作用：**常用于记录系统的配置信息。</p>
+<p>**常量名命名规范：**建议使用大写英文字母，多个单词使用下划线连接起来。</p>
+<p><strong>使用常量记录系统配置信息的优势，以及执行原理：</strong></p>
+<ul>
+<li>代码可读性更好，可维护性也更好。</li>
+<li>程序编译后，常量会被“宏替换”：出现常量的地方全部会被替换成其记住的字面量，这样可以保证使用常量和直接用字面量的性能是一样的。</li>
+</ul>
+<h2 id="设计模式——单例设计模式"><a href="#设计模式——单例设计模式" class="headerlink" title="设计模式——单例设计模式" data-stellar-navigation=""></a>设计模式——单例设计模式</h2><p>一个问题通常有n种解法，其中肯定 有一种解法是最优的，这个最优的解法被人总结出来了，称之为<strong>设计模式</strong>。</p>
+<p>设计模式有20多种，对应20多种软件开发中会遇到的问题。</p>
+<p><strong>关于设计模式，主要学什么？</strong></p>
+<ul>
+<li>解决什么问题？</li>
+<li>怎么写？</li>
+</ul>
+<h3 id="单例设计模式"><a href="#单例设计模式" class="headerlink" title="单例设计模式" data-stellar-navigation=""></a>单例设计模式</h3><p>**作用：**确保某个类只能创建一个对象。</p>
+<h4 id="饿汉式单例"><a href="#饿汉式单例" class="headerlink" title="饿汉式单例" data-stellar-navigation=""></a>饿汉式单例</h4><p>拿对象时，对象早就创建好了</p>
+<p><strong>写法，实现步骤：</strong></p>
+<ul>
+<li>把类的构造器私有。</li>
+<li>定义一个类变量记住类的一个对象。</li>
+<li>定义一个类方法，返回对象。</li>
+</ul>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 饿汉式单例： 拿对象时，对象早就创建好了</span></span><br><span class="line"><span class="comment">// 设计成单例设计模式</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">A</span> {</span><br><span class="line">    <span class="comment">// 2 定义一个静态变量，用于记录本类的唯一对象</span></span><br><span class="line">    <span class="comment">// 静态变量只加载一份</span></span><br><span class="line">    <span class="comment">// public static final A a = new A(); // 做法一：可以设置成常量，外部不能通过A.a = XX 修改</span></span><br><span class="line">    <span class="keyword">private</span> <span class="keyword">static</span> <span class="type">A</span> <span class="variable">a</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">A</span>();  <span class="comment">// 做法二：私有化</span></span><br><span class="line">    <span class="comment">//1 私有化构造器：确保单例类对外不能被创建太多对象，单例才有可能性</span></span><br><span class="line">    <span class="type">private</span> <span class="title function_">A</span><span class="params">()</span> {</span><br><span class="line">    }</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">A</span> <span class="title function_">getInstance</span><span class="params">()</span> {</span><br><span class="line">        <span class="keyword">return</span> a;</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<h4 id="懒汉式单例"><a href="#懒汉式单例" class="headerlink" title="懒汉式单例" data-stellar-navigation=""></a>懒汉式单例</h4><p>用对象时，才开始创建对象</p>
+<p><strong>写法，实现步骤：</strong></p>
+<ul>
+<li>把类的构造器私有。</li>
+<li>定义一个静态变量用于存储对象。</li>
+<li>提供一个静态方法，保证返回的是同一个对象。</li>
+</ul>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 设计成单例设计模式</span></span><br><span class="line"><span class="comment">// 懒汉式单例： 用对象时，才开始创建对象</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">B</span> {</span><br><span class="line">    <span class="comment">// 2 定义一个静态变量，用于记录本类的唯一对象</span></span><br><span class="line">    <span class="comment">// 静态变量只加载一份</span></span><br><span class="line">    <span class="keyword">private</span> <span class="keyword">static</span> B b;  <span class="comment">// 做法二：私有化</span></span><br><span class="line">    <span class="comment">//1 私有化构造器：确保单例类对外不能被创建太多对象，单例才有可能性</span></span><br><span class="line">    <span class="type">private</span> <span class="title function_">B</span><span class="params">()</span> {</span><br><span class="line">    }</span><br><span class="line">    <span class="comment">// 真正需要对象时才开始创建对象</span></span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">B</span> <span class="title function_">getInstance</span><span class="params">()</span> {</span><br><span class="line">        <span class="keyword">if</span>(b == <span class="literal">null</span>){</span><br><span class="line">            b = <span class="keyword">new</span> <span class="title class_">B</span>();</span><br><span class="line">        }</span><br><span class="line">        System.out.println(b);</span><br><span class="line">        <span class="keyword">return</span> b;</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<h2 id="枚举类"><a href="#枚举类" class="headerlink" title="枚举类" data-stellar-navigation=""></a>枚举类</h2><p>枚举是一种特殊类。</p>
+<p><strong>枚举类写法：</strong></p>
+<figure class="highlight text"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">修饰符 enum 枚举类名{</span><br><span class="line">	名称1，名称2...</span><br><span class="line">	其他成员...</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>枚举类特点：</strong></p>
+<ul>
+<li>枚举类中的第一行，只能写枚举类的对象名称，且要用逗号隔开。这些名称，本质是常量，每个常量都记录了枚举类的一个对象。</li>
+<li>枚举都是最终类，不可以被继承，枚举类都是继承java.lang.Enum类的。</li>
+<li>枚举类的构造器都是私有的（写不写都只能是私有的），因此，枚举类对外不能创建对象。</li>
+<li>编译器为枚举类新增了几个方法，比如values、valueOf</li>
+</ul>
+<p><strong>注意：</strong></p>
+<ul>
+<li>Enum类重写了toString方法，返回对象名</li>
+</ul>
+<p><strong>源文件</strong></p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">enum</span> <span class="title class_">A</span> {</span><br><span class="line">    X,Y,Z;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Test</span> {</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> {</span><br><span class="line">        <span class="type">A</span> <span class="variable">a1</span> <span class="operator">=</span> A.X;</span><br><span class="line">        System.out.println(a1);<span class="comment">// X  等同于a1.toString() Enum类重写了toString方法，返回对象名</span></span><br><span class="line">        System.out.println(a1.toString()); <span class="comment">// X</span></span><br><span class="line">        System.out.println(a1.name()); <span class="comment">// X</span></span><br><span class="line">        System.out.println(a1.ordinal()); <span class="comment">// 0 获取索引</span></span><br><span class="line">    }</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p>反编译class后的文件内容</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// Compiled from "A.java"</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">final</span> <span class="keyword">class</span> <span class="title class_">A</span> <span class="keyword">extends</span> <span class="title class_">java</span>.lang.Enum&lt;A&gt; {</span><br><span class="line">  <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">final</span> A X;</span><br><span class="line">  <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">final</span> A Y;</span><br><span class="line">  <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">final</span> A Z;</span><br><span class="line">  <span class="type">private</span> <span class="title function_">A</span><span class="params">()</span> {}</span><br><span class="line">  <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">A</span>[] <span class="title function_">values</span><span class="params">()</span>;</span><br><span class="line">  <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">A</span> <span class="title function_">valueOf</span><span class="params">(java.lang.String)</span>;</span><br><span class="line">  <span class="keyword">static</span> {}</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>枚举类的常见应用场景：</strong></p>
+<ul>
+<li>枚举类很适合做信息分类和标志。</li>
+</ul>
+<h2 id="抽象类"><a href="#抽象类" class="headerlink" title="抽象类" data-stellar-navigation=""></a>抽象类</h2><p>在Java中有一个关键字叫：<strong>abstract</strong>，他就是抽象的意思，他可以修饰<strong>类、成员方法</strong>。</p>
+<ul>
+<li><p>abstract修饰类，这个类就是抽象类。</p>
+</li>
+<li><p>abstract修饰方法，这个方法就是抽象方法。</p>
+<p>抽象方法必须abstract修饰，只有方法签名，不能有方法体。</p>
+  <figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">abstract</span> class 类名{</span><br><span class="line">	<span class="keyword">public</span> <span class="keyword">abstract</span> <span class="type">void</span> <span class="title function_">test</span><span class="params">()</span>; <span class="comment">// 不能有花括号 方法体</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure></li>
+</ul>
+<p><strong>抽象类的注意事项、特点：</strong></p>
+<ul>
+<li>抽象类中不一定要有抽象方法，有抽象方法的类必须是抽象类。</li>
+<li>类有的成员：成员变量、方法、构造器、抽象类都可以有。</li>
+<li>抽象类最主要的特点是：抽象类不能创建对象，仅作为一种特殊的父类，让子类继承并实现。</li>
+<li>一个类继承抽象类，必须重写完抽象类的全部抽象方法，否则这个类也必须定义成抽象类</li>
+</ul>
+<p><strong>使用抽象类的好处：</strong></p>
+<ul>
+<li>父类知道每个子类都要做某个行为，但每个子类要做的情况情况不一样，父类就定义成抽象方法，交给子类去重写实现， <strong>我们设计这样的抽象类，就是为了更好的支持多态。</strong></li>
+</ul>
+<h2 id="设计模式-——-模版方法"><a href="#设计模式-——-模版方法" class="headerlink" title="设计模式 —— 模版方法" data-stellar-navigation=""></a>设计模式 —— 模版方法</h2><p>基本实现使用抽象类</p>
+<ul>
+<li>提供一个方法作为完成某类功能的模版，模版方法封装了每个实现步骤，但允许子类提供特定步骤的实现。</li>
+<li>模版方法设计模式可以：提高代码复用，并简化子类设计。</li>
+</ul>
+<p><strong>实现方法：</strong></p>
+<ul>
+<li>定义一个抽象类</li>
+<li>在里面定义2个方法<ul>
+<li>一个是模版方法：把共同的实现步骤放里面去</li>
+<li>一个是抽象方法：不确定的实现步骤，交给具体的子类来完成。</li>
+</ul>
+</li>
+</ul>
+<p><strong>建议使用final关键字修饰模版方法，为什么？</strong></p>
+<ul>
+<li>模版方法是给子类直接使用的，不能被子类重写。</li>
+<li>一旦子类重写了模版方法，模版方法就失效了。</li>
+</ul>
+<h2 id="接口"><a href="#接口" class="headerlink" title="接口" data-stellar-navigation=""></a>接口</h2><p>Java提供了一个关键字interface定义出接口。</p>
+<p><strong>JDK8之前接口中只能写常量和抽象方法。</strong></p>
+<ul>
+<li><p>常量：接口中定义常量可以省略public static final不写，默认会加上去</p>
+</li>
+<li><p>抽象方法：接口中定义抽象方法可以省略public abstract不写，默认会加上去</p>
+</li>
+<li><p>接口不能创建对象。</p>
+</li>
+<li><p>接口是用来被类实现（implements）的，实现接口的类称为实现类，一个类可以同时实现多个接口。</p>
+<p><strong>实现类实现多个接口，必须重写完全部接口的全部抽象方法，否则这个类必须定义成抽象类。</strong></p>
+</li>
+</ul>
+<figure class="highlight text"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">修饰符 class 实现类类名 implements 接口1，接口2，接口3...{</span><br><span class="line">	// 实现类实现多个接口，必须重写完全部接口的全部抽象方法，否则这个类必须定义成抽象类。</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight text"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">public interface 接口名{</span><br><span class="line">	// 成员变量（常量）</span><br><span class="line">	// 成员方法 （抽象方法）</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>接口的好处？</strong></p>
+<ul>
+<li>弥补了类单继承的不足，使类的角色更多，功能更强大。</li>
+<li>让程序可以面向接口编程，这样程序员就可以灵活方便的切换各种业务实现（更利于程序的解耦合）。</li>
+</ul>
+<p><strong>JDK8开始，接口新增了三种形式的方法：</strong></p>
+<ul>
+<li><p>默认方法（实例方法）：使用defalut修饰，默认会被加上public修饰。</p>
+<p>**如何调用？**使用接口的实现类的对象来调用</p>
+</li>
+<li><p>私有方法：<strong>JDK9开始才支持，</strong></p>
+<p>**如何调用？**使用接口中的其他实例方法来调用它</p>
+</li>
+<li><p>静态方法（类方法）：使用static修饰，默认会被加上public修饰</p>
+<p>**注意：**只能用接口名来调用，实现类也不行。</p>
+</li>
+</ul>
+<p><strong>接口注意事项：</strong></p>
+<ul>
+<li>接口与接口可以多继承，一个接口可以同时继承多个接口<ul>
+<li>类与类：单继承，一个类只能继承一个直接父类</li>
+<li>类与接口：多实现，一个类可以同时实现多个接口</li>
+<li>接口与接口：多继承，一个接口可以同时继承多个接口</li>
+</ul>
+</li>
+<li>一个接口继承多个接口，如果多个接口中存在方法签名相同返回值类型不同的冲突，则此时不支持多继承，也不支持多实现<ul>
+<li><strong>签名完全相同、返回相同</strong>：支持多继承/多实现，不冲突。</li>
+<li><strong>签名相同但返回值不同</strong>：Java 本身不允许（与继承几个接口无关），接口/类都会报错。</li>
+<li><strong>签名不同</strong>：构成重载，支持多继承/多实现。</li>
+<li><strong>同签名且都是 default 方法</strong>：才需要子接口或实现类重写消歧。</li>
+</ul>
+</li>
+<li>一个类继承了父类，又同时实现了接口，如果父类中和接口中有同名的默认方法，实现类会优先用父类的。</li>
+<li>一个类实现了多个接口，如果多个接口中存在同名的默认方法，可以不冲突，这个类重写该方法即可。</li>
+</ul>
+<h2 id="抽象类和接口区别"><a href="#抽象类和接口区别" class="headerlink" title="抽象类和接口区别" data-stellar-navigation=""></a>抽象类和接口区别</h2><p><strong>相同点：</strong></p>
+<ul>
+<li>都是抽象形式，都可以有抽象方法，都不能创建对象。</li>
+<li>都是派生子类形式：抽象类是被子类继承使用，接口是被实现类实现。</li>
+<li>一个类继承抽象类或者实现接口，都必须重写完他们的抽象方法，否则自己要称为抽象类或者报错。</li>
+<li>都能支持多态，都能够实现解耦合。</li>
+</ul>
+<p><strong>不同点：</strong></p>
+<ul>
+<li>抽象类中可以定义类的全部普通成员，接口中只能定义常量，抽象方法（JDK8新增的三种方式）。</li>
+<li>抽象类只能被类单继承，接口可以被类多实现。</li>
+<li>一个类继承抽象类就不能再继承其他类，一个类实现了接口（还可以继承其他类或实现其他接口）。</li>
+<li>抽象类体现模版思想：更利于做父类，实现代码复用性。</li>
+<li>接口更适合做功能的解耦合：解耦合性更强，更灵活。</li>
+</ul>
+<h2 id="代码块"><a href="#代码块" class="headerlink" title="代码块" data-stellar-navigation=""></a>代码块</h2><p>代码块是类的5大成分之一（成员变量、构造器、方法、代码块、内部类）</p>
+<p><strong>代码块分为2种：</strong></p>
+<ul>
+<li><p>静态代码块：</p>
+<p>格式：<code>static{}</code></p>
+<p>**特点：**有static修饰，属于类，与类一起优先加载，类加载时自动执行，由于类只会加载一次，所以静态代码块也只会执行一次。</p>
+<p>作用：完成类的初始化，例如：对静态变量的初始化赋值。</p>
+</li>
+<li><p>实例代码块：</p>
+<p>格式：<code>{}</code></p>
+<p>**特点：**每次创建对象时，执行实例代码块，并在构造器前执行。</p>
+<p>**作用：**和构造器一样，都是用来完成对象初始化的，例如：对实例变量进行初始化赋值。</p>
+</li>
+</ul>
+<h2 id="内部类"><a href="#内部类" class="headerlink" title="内部类" data-stellar-navigation=""></a>内部类</h2><p>内部类是类的5大成分之一（成员变量、构造器、方法、代码块、内部类）</p>
+<p>如果一个类定义在另一个类的内部，这个类就是内部类。</p>
+<p>**场景：**当一个类的内部，包含了一个完整的事物，且这个事物没有必要单独设计时，就可以把这个事物设计成内部类。</p>
+<p><strong>内部类分为：</strong></p>
+<ul>
+<li>成员内部类</li>
+<li>静态内部类</li>
+<li>局部内部类</li>
+<li>匿名内部类</li>
+</ul>
+<h3 id="成员内部类"><a href="#成员内部类" class="headerlink" title="成员内部类" data-stellar-navigation=""></a><strong>成员内部类</strong></h3><p>就是类中的一个普通成员，类似于普通的成员变量、成员方法。</p>
+<p>成员内部类：无static修饰，属于外部类的对象持有的。</p>
+<p><strong>成员内部类访问外部类成员的特点：</strong></p>
+<ul>
+<li>成员内部类中可以直接访问外部类的静态成员（静态变量和静态方法），也可以直接访问外部类的实例成员。</li>
+<li>成员内部类的实例方法中，可以直接拿到当前寄生的外部类对象：<code>外部类名.this</code></li>
+</ul>
+<p><strong>使用：</strong><code>外部类名称.内部类名称 对象名 = new 外部类名称().new 内部类名称()</code></p>
+<figure class="highlight css"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">public class Outer{</span><br><span class="line">  // 成员内部类</span><br><span class="line">	public class Inner{</span><br><span class="line">	</span><br><span class="line">	}</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line">// 使用</span><br><span class="line">Outer<span class="selector-class">.Inner</span> oi = new Outer()<span class="selector-class">.new</span> Inner();</span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Outer</span> {</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">String</span> <span class="variable">name</span> <span class="operator">=</span> <span class="string">"zhangsan"</span>;</span><br><span class="line">    <span class="keyword">public</span> <span class="type">String</span> <span class="variable">remark</span> <span class="operator">=</span> <span class="string">"备忘录"</span>;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">test</span><span class="params">()</span> {</span><br><span class="line">        System.out.println(<span class="string">"Outer 的静态方法test"</span>);</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">    <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">run</span><span class="params">()</span> {</span><br><span class="line">        System.out.println(<span class="string">"Outer 的实例方法run"</span>);</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Inner</span> {</span><br><span class="line">        <span class="keyword">private</span> String password;</span><br><span class="line">        <span class="keyword">public</span> <span class="type">String</span> <span class="variable">name</span><span class="operator">=</span><span class="string">"lisi"</span>;</span><br><span class="line"></span><br><span class="line">        <span class="type">public</span> <span class="title function_">Inner</span><span class="params">()</span> {</span><br><span class="line">        }</span><br><span class="line"></span><br><span class="line">        <span class="type">public</span> <span class="title function_">Inner</span><span class="params">(String password)</span> {</span><br><span class="line">            <span class="built_in">this</span>.password = password;</span><br><span class="line">        }</span><br><span class="line"></span><br><span class="line">        <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">show</span><span class="params">()</span> {</span><br><span class="line">            System.out.println(<span class="string">"Inner show"</span>);</span><br><span class="line">            System.out.println(<span class="string">"Outer name:"</span> + Outer.name);</span><br><span class="line">            System.out.println(<span class="string">"Inner name:"</span> + name);</span><br><span class="line">            System.out.println(<span class="string">"Outer remark:"</span> + remark);</span><br><span class="line">            System.out.println(<span class="built_in">this</span>); <span class="comment">// this 当前对象</span></span><br><span class="line">            System.out.println(Outer.<span class="built_in">this</span>);<span class="comment">// 寄生的外部对象</span></span><br><span class="line">        }</span><br><span class="line">        <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">setPassword</span><span class="params">(String password)</span> {</span><br><span class="line">            <span class="built_in">this</span>.password = password;</span><br><span class="line">        }</span><br><span class="line">        <span class="keyword">public</span> <span class="type">String</span> <span class="title function_">getPassword</span><span class="params">()</span> {</span><br><span class="line">            <span class="keyword">return</span> password;</span><br><span class="line">        }</span><br><span class="line">    }</span><br><span class="line">}</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+
+<h3 id="静态内部类"><a href="#静态内部类" class="headerlink" title="静态内部类" data-stellar-navigation=""></a>静态内部类</h3><p>有static修饰的内部类，属于外部类自己持有。</p>
+<p>使用：<code>外部类名.内部类名 对象名 = new 外部类.内部类()</code></p>
+<p><strong>静态内部类访问外部类成员的特点：</strong></p>
+<ul>
+<li>静态类中可以直接访问外部类的静态成员</li>
+<li>静态内部本垒中不可以直接访问外部类的实例成员</li>
+</ul>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Outer</span>{</span><br><span class="line">	<span class="comment">// 静态内部类</span></span><br><span class="line">	<span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">class</span> <span class="title class_">Inner</span>{</span><br><span class="line">		</span><br><span class="line">	}</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="comment">// 使用</span></span><br><span class="line">Outer.<span class="type">Inner</span> <span class="variable">oi</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Outer</span>.Inner()</span><br></pre></td></tr></tbody></table></figure>
+
+<h3 id="局部内部类"><a href="#局部内部类" class="headerlink" title="局部内部类" data-stellar-navigation=""></a>局部内部类</h3><p>局部内部类是定义在方法中、代码块、构造器等执行体中。</p>
+<p>很鸡肋，几乎不使用。</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Test</span>{</span><br><span class="line">	<span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span>{</span><br><span class="line">		<span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">go</span><span class="params">()</span>{</span><br><span class="line">			<span class="keyword">class</span> <span class="title class_">A</span>{</span><br><span class="line">				</span><br><span class="line">			}</span><br><span class="line">			</span><br><span class="line">			<span class="keyword">abstract</span> <span class="keyword">class</span> <span class="title class_">B</span>{</span><br><span class="line">			</span><br><span class="line">			}</span><br><span class="line">			</span><br><span class="line">			<span class="keyword">interface</span> <span class="title class_">c</span>{</span><br><span class="line">			</span><br><span class="line">			}</span><br><span class="line">				</span><br><span class="line">		}</span><br><span class="line">	}</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<h3 id="匿名内部类"><a href="#匿名内部类" class="headerlink" title="匿名内部类" data-stellar-navigation=""></a>匿名内部类</h3><p>是一种特殊的局部内部类。</p>
+<p>所谓匿名：指的是程序员不需要为这个类声明名字，默认有个隐藏的名字。</p>
+<figure class="highlight text"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">new 类或接口(参数值...){</span><br><span class="line">	类体(一般是方法重写)</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">new</span> <span class="title class_">Animal</span>(){</span><br><span class="line">	<span class="meta">@override</span></span><br><span class="line">	<span class="keyword">public</span> <span class="type">void</span> <span class="title function_">cry</span><span class="params">()</span>{</span><br><span class="line">	</span><br><span class="line">	}</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p>**特点：**匿名内部类本质是一个子类，并会立即创建出一个子类对象。</p>
+<p>**作用：**用于更方便的创建一个子类对象。</p>
+<p>匿名内部类实际上是有名字的：外部类名$编号.class</p>
+<p><strong>匿名内部类在开发中的常见形式：</strong></p>
+<ul>
+<li>通常可以做为一个对象参数传送给方法。</li>
+</ul>
+<p><strong>匿名内部类在开发中的真实使用场景示例：</strong></p>
+<ul>
+<li><p>调用别人提供的方法实现需求时，这个方法正好可以让我们传输一个匿名内部类对象给其使用。</p>
+<p>多数情况下，开发中不是我们主动要去写匿名内部类，而是用别人的功能的时候，别人可以让我们写一个匿名内部类</p>
+  <figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 创建一个登录窗口，窗口上只有一个按钮</span></span><br><span class="line">  <span class="type">JFrame</span> <span class="variable">win</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">JFrame</span>(<span class="string">"登录窗口"</span>);</span><br><span class="line">  win.setSize(<span class="number">300</span>, <span class="number">200</span>);</span><br><span class="line">  win.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);</span><br><span class="line">  win.setLocationRelativeTo(<span class="literal">null</span>);</span><br><span class="line"></span><br><span class="line">  <span class="type">JPanel</span> <span class="variable">panel</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">JPanel</span>();</span><br><span class="line">  win.add(panel);</span><br><span class="line"></span><br><span class="line">  <span class="type">JButton</span> <span class="variable">btn</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">JButton</span>(<span class="string">"登录"</span>);</span><br><span class="line">  panel.add(btn);</span><br><span class="line"></span><br><span class="line">  <span class="comment">// java要求必须给这个按钮添加一个点击事件监听对喜庆，这样就可以监听用户的点击操作，就可以做出反应</span></span><br><span class="line">  btn.addActionListener(<span class="keyword">new</span> <span class="title class_">ActionListener</span>() {</span><br><span class="line">      <span class="meta">@Override</span></span><br><span class="line">      <span class="keyword">public</span> <span class="type">void</span> <span class="title function_">actionPerformed</span><span class="params">(ActionEvent e)</span> {</span><br><span class="line">          System.out.println(<span class="string">"登录成功"</span>);</span><br><span class="line">      }</span><br><span class="line">  });</span><br><span class="line">  win.setVisible(<span class="literal">true</span>);</span><br></pre></td></tr></tbody></table></figure>
+
+  <figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">Student</span>[] <span class="variable">students</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Student</span>[<span class="number">6</span>];</span><br><span class="line">students[<span class="number">0</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"张三"</span>, <span class="number">18</span>, <span class="number">1.75</span>, <span class="string">"男"</span>);</span><br><span class="line">students[<span class="number">1</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"李四"</span>, <span class="number">18</span>, <span class="number">1.90</span>, <span class="string">"男"</span>);</span><br><span class="line">students[<span class="number">2</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"王五"</span>, <span class="number">15</span>, <span class="number">1.75</span>, <span class="string">"女"</span>);</span><br><span class="line">students[<span class="number">3</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"赵六"</span>, <span class="number">18</span>, <span class="number">1.80</span>, <span class="string">"男"</span>);</span><br><span class="line">students[<span class="number">4</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"孙七"</span>, <span class="number">20</span>, <span class="number">1.60</span>, <span class="string">"女"</span>);</span><br><span class="line">students[<span class="number">5</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"周八"</span>, <span class="number">18</span>, <span class="number">1.75</span>, <span class="string">"男"</span>);</span><br><span class="line"><span class="comment">// Arrays.sort(students, (s1, s2) -&gt; s1.getAge() - s2.getAge());</span></span><br><span class="line">Arrays.sort(students, <span class="keyword">new</span> <span class="title class_">Comparator</span>&lt;Student&gt;() {</span><br><span class="line">    <span class="meta">@Override</span></span><br><span class="line">    <span class="keyword">public</span> <span class="type">int</span> <span class="title function_">compare</span><span class="params">(Student o1, Student o2)</span> {</span><br><span class="line">        <span class="keyword">return</span> o1.getAge() - o2.getAge();</span><br><span class="line">    }</span><br><span class="line">});</span><br></pre></td></tr></tbody></table></figure></li>
+</ul>
+<h2 id="函数式编程"><a href="#函数式编程" class="headerlink" title="函数式编程" data-stellar-navigation=""></a>函数式编程</h2><p>使用Lambda函数替代某些匿名内部类对象，从而让程序代码更简洁，可读性更好。</p>
+<p><strong>Lambda表达式</strong></p>
+<ul>
+<li>JDK8开始新增的一种语法形式，它表示函数。</li>
+<li>可以用于替代某些**匿名内部类对象，**从而让程序更简洁，可读性更好。</li>
+<li>Lambda并不是可以简化全部的匿名内部类，Lambda只能简化函数式接口的匿名内部类。</li>
+</ul>
+<p><strong>注意：Lambda表达式只能替代函数式接口的匿名内部类。</strong></p>
+<p><strong>什么是函数式接口？</strong></p>
+<ul>
+<li>有且仅有 一个抽象方法的接口。</li>
+</ul>
+<figure class="highlight text"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">(被重写方法的形参列表)-&gt;{</span><br><span class="line">	被重写方法的方法体代码</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">@FunctionalInterface</span> <span class="comment">// 声明函数式接口的注解 如果有两个抽象方法会报错</span></span><br><span class="line"><span class="keyword">interface</span> <span class="title class_">Swim</span>{</span><br><span class="line">    <span class="type">void</span> <span class="title function_">swimming</span><span class="params">()</span>;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>Lambda表达式的省略规则：</strong></p>
+<p>**作用：**用于进一步简化Lambda表达式的写法。</p>
+<p><strong>具体规则：</strong></p>
+<ul>
+<li>参数类型全部可以省略不写。</li>
+<li>如果只有一个参数，参数类型省略的同时<code>()</code> 也可以省略，但多个参数不能省略<code>()</code> 。</li>
+<li>如果Lambda表达式中只有一行代码，大括号可以不写，同时要省略分号，如果这行代码是return语句，也必须去掉return。</li>
+</ul>
+<h3 id="静态方法引用"><a href="#静态方法引用" class="headerlink" title="静态方法引用" data-stellar-navigation=""></a>静态方法引用</h3><p><code>类名::静态方法</code></p>
+<p><strong>使用场景：</strong></p>
+<p>如果某个Lambda表达式里只是调用一个静态方法，并且<code>→</code> 前后参数的形式一致，就可以使用静态方法 引用。</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Test4</span> {</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> {</span><br><span class="line">        <span class="type">Student</span>[] <span class="variable">students</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Student</span>[<span class="number">6</span>];</span><br><span class="line">        students[<span class="number">0</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"张三"</span>, <span class="number">18</span>, <span class="number">1.75</span>, <span class="string">"男"</span>);</span><br><span class="line">        students[<span class="number">1</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"李四"</span>, <span class="number">18</span>, <span class="number">1.90</span>, <span class="string">"男"</span>);</span><br><span class="line">        students[<span class="number">2</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"王五"</span>, <span class="number">15</span>, <span class="number">1.75</span>, <span class="string">"女"</span>);</span><br><span class="line">        students[<span class="number">3</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"赵六"</span>, <span class="number">18</span>, <span class="number">1.80</span>, <span class="string">"男"</span>);</span><br><span class="line">        students[<span class="number">4</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"孙七"</span>, <span class="number">20</span>, <span class="number">1.60</span>, <span class="string">"女"</span>);</span><br><span class="line">        students[<span class="number">5</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"周八"</span>, <span class="number">18</span>, <span class="number">1.75</span>, <span class="string">"男"</span>);</span><br><span class="line">	       </span><br><span class="line">        Arrays.sort(students, <span class="keyword">new</span> <span class="title class_">Comparator</span>&lt;Student&gt;() {</span><br><span class="line">            <span class="meta">@Override</span></span><br><span class="line">            <span class="keyword">public</span> <span class="type">int</span> <span class="title function_">compare</span><span class="params">(Student o1, Student o2)</span> {</span><br><span class="line">                <span class="keyword">return</span> o1.getAge() - o2.getAge();</span><br><span class="line">            }</span><br><span class="line">        });</span><br><span class="line">        </span><br><span class="line">        Arrays.sort(students, (s1, s2) -&gt; s1.getAge() - s2.getAge());</span><br><span class="line">        </span><br><span class="line">        <span class="comment">// 前后参数一致都是o1,o2，并且只是调用一个静态方法 ，所以可以使用静态方法引用简写 类名::静态方法</span></span><br><span class="line">        Arrays.sort(students, (o1, o2) -&gt; Student.compareByAge(o1, o2));</span><br><span class="line">        <span class="comment">// 静态方法引用</span></span><br><span class="line">        Arrays.sort(students,Student::compareByAge);</span><br><span class="line"></span><br><span class="line">        <span class="keyword">for</span> (<span class="type">int</span> <span class="variable">i</span> <span class="operator">=</span> <span class="number">0</span>; i &lt; students.length; i++) {</span><br><span class="line">            System.out.println(students[i]);</span><br><span class="line">        }</span><br><span class="line">    }</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>Student类：</strong></p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> lombok.AllArgsConstructor;</span><br><span class="line"><span class="keyword">import</span> lombok.Data;</span><br><span class="line"><span class="keyword">import</span> lombok.NoArgsConstructor;</span><br><span class="line"></span><br><span class="line"><span class="meta">@Data</span></span><br><span class="line"><span class="meta">@AllArgsConstructor</span></span><br><span class="line"><span class="meta">@NoArgsConstructor</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Student</span> {</span><br><span class="line">    <span class="keyword">private</span> String name;</span><br><span class="line">    <span class="keyword">private</span> <span class="type">int</span> age;</span><br><span class="line">    <span class="keyword">private</span> <span class="type">double</span> height;</span><br><span class="line">    <span class="keyword">private</span> String sex;</span><br><span class="line">    <span class="comment">//  静态方法</span></span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">int</span> <span class="title function_">compareByAge</span><span class="params">(Student o1,Student o2)</span>{</span><br><span class="line">        <span class="keyword">return</span> o1.getAge() - o2.getAge();</span><br><span class="line">    }</span><br><span class="line">   </span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<h3 id="静态方法引用-1"><a href="#静态方法引用-1" class="headerlink" title="静态方法引用" data-stellar-navigation=""></a>静态方法引用</h3><p><code>对象名::实例方法</code></p>
+<p><strong>使用场景：</strong></p>
+<p>如果某个Lambda表达式里只是通过对象名称调用一个实例方法，并且<code>→</code> 前后参数的形式一致，就可以使用实例方法引用。</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Test4</span> {</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> {</span><br><span class="line">        <span class="type">Student</span>[] <span class="variable">students</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Student</span>[<span class="number">6</span>];</span><br><span class="line">        students[<span class="number">0</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"张三"</span>, <span class="number">18</span>, <span class="number">1.75</span>, <span class="string">"男"</span>);</span><br><span class="line">        students[<span class="number">1</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"李四"</span>, <span class="number">18</span>, <span class="number">1.90</span>, <span class="string">"男"</span>);</span><br><span class="line">        students[<span class="number">2</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"王五"</span>, <span class="number">15</span>, <span class="number">1.75</span>, <span class="string">"女"</span>);</span><br><span class="line">        students[<span class="number">3</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"赵六"</span>, <span class="number">18</span>, <span class="number">1.80</span>, <span class="string">"男"</span>);</span><br><span class="line">        students[<span class="number">4</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"孙七"</span>, <span class="number">20</span>, <span class="number">1.60</span>, <span class="string">"女"</span>);</span><br><span class="line">        students[<span class="number">5</span>] = <span class="keyword">new</span> <span class="title class_">Student</span>(<span class="string">"周八"</span>, <span class="number">18</span>, <span class="number">1.75</span>, <span class="string">"男"</span>);</span><br><span class="line">        <span class="comment">// 前后参数一致都是o1,o2，并且只是调用一个实例方法 ，所以可以使用实例方法引用简写 对象名::实例方法</span></span><br><span class="line"></span><br><span class="line">        <span class="type">Student</span> <span class="variable">t</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Student</span>();</span><br><span class="line">        Arrays.sort(students, (o1, o2) -&gt; t.compareByHeight(o1, o2));</span><br><span class="line">        Arrays.sort(students, t::compareByHeight);</span><br><span class="line"></span><br><span class="line">        <span class="keyword">for</span> (<span class="type">int</span> <span class="variable">i</span> <span class="operator">=</span> <span class="number">0</span>; i &lt; students.length; i++) {</span><br><span class="line">            System.out.println(students[i]);</span><br><span class="line">        }</span><br><span class="line">    }</span><br><span class="line">}</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+
+<p><strong>Student类</strong></p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">import</span> lombok.AllArgsConstructor;</span><br><span class="line"><span class="keyword">import</span> lombok.Data;</span><br><span class="line"><span class="keyword">import</span> lombok.NoArgsConstructor;</span><br><span class="line"></span><br><span class="line"><span class="meta">@Data</span></span><br><span class="line"><span class="meta">@AllArgsConstructor</span></span><br><span class="line"><span class="meta">@NoArgsConstructor</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Student</span> </span><br><span class="line">    <span class="keyword">private</span> String name;</span><br><span class="line">    <span class="keyword">private</span> <span class="type">int</span> age;</span><br><span class="line">    <span class="keyword">private</span> <span class="type">double</span> height;</span><br><span class="line">    <span class="keyword">private</span> String sex;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">public</span> <span class="type">int</span> <span class="title function_">compareByHeight</span><span class="params">(Student o1,Student o2)</span>{</span><br><span class="line">        <span class="keyword">return</span> Double.compare(o1.getHeight(), o2.getHeight());</span><br><span class="line">    }</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+
+<h3 id="特定类的方法引用"><a href="#特定类的方法引用" class="headerlink" title="特定类的方法引用" data-stellar-navigation=""></a>特定类的方法引用</h3><p><code>特定类的名称::方法</code></p>
+<p><strong>使用场景：</strong></p>
+<p>如果某个Lambda表达式只是调用一个特定类型的**实例方法，**并且前面参数列表中的第一个参数是作为方法的主调，后面的所有参数都是作为该实例方法的入参的，则此时就可以使用特定类型的方法引用。</p>
+<figure class="highlight java"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="keyword">class</span> <span class="title class_">Test5</span> {</span><br><span class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="type">void</span> <span class="title function_">main</span><span class="params">(String[] args)</span> {</span><br><span class="line">        <span class="type">String</span>[] <span class="variable">names</span> <span class="operator">=</span> {<span class="string">"Tom"</span>,<span class="string">"Jerry"</span>,<span class="string">"Bobi"</span>,<span class="string">"曹操"</span>,<span class="string">"Mike"</span>,<span class="string">"angela"</span>,<span class="string">"Dlei"</span>,<span class="string">"Jack"</span>,<span class="string">"Rose"</span>,<span class="string">"Andy"</span>,<span class="string">"caocao"</span>};</span><br><span class="line">        <span class="comment">// 忽略大小写进行排序</span></span><br><span class="line">        <span class="comment">// Arrays.sort(names, new Comparator&lt;String&gt;() {</span></span><br><span class="line">        <span class="comment">//     @Override</span></span><br><span class="line">        <span class="comment">//     public int compare(String o1, String o2) {</span></span><br><span class="line">        <span class="comment">//         return o1.compareToIgnoreCase(o2);</span></span><br><span class="line">        <span class="comment">//     }</span></span><br><span class="line">        <span class="comment">// });</span></span><br><span class="line">        Arrays.sort(names, (String o1, String o2) -&gt; o1.compareToIgnoreCase(o2));</span><br><span class="line"></span><br><span class="line">        Arrays.sort(names, String::compareToIgnoreCase);</span><br><span class="line"></span><br><span class="line">        System.out.println(Arrays.toString(names));</span><br><span class="line">    }</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+
+<h3 id="构造器引用"><a href="#构造器引用" class="headerlink" title="构造器引用" data-stellar-navigation=""></a>构造器引用</h3><p><code>类名::new</code></p>
+<p><strong>使用场景：</strong></p>
+<p>如果某个Lambda表达式里只是在创建对象，并且<code>→</code>前后参数情况一致，就可以使用构造器引用。</p>
+</article>
+
+
+<div class="article-footer slide-up">
+    <section id="license">
+      <div class="header"><span>许可协议</span></div>
+      <div class="body"><p>本文采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">署名-非商业性使用-相同方式共享 4.0 国际</a> 许可协议，转载请注明出处。</p>
+</div>
+    </section></div>
+
+
+
+
+
+
+<footer class="page-footer slide-up footnote"><hr><div class="text"><p>本站由 <a href="/">zyxuni</a> 使用 <a target="_blank" rel="noopener" href="https://github.com/xaoxuu/hexo-theme-stellar/tree/2.0.0">Stellar 2.0.0</a> 主题创建。<br>本博客所有文章除特别声明外，均采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 许可协议，转载请注明出处。</p>
+</div></footer>
+</main>
+<aside data-stellar-runtime-region="" id="rightbar-region" class="site-region site-region--rightbar" data-region="rightbar" aria-label="Rightbar"><div class="site-region__surface ui-drawer-surface"><div class="site-region__viewport"><div class="widgets widget-stack widget-stack--rightbar widget-stack--rightbar"><div class="widget-instance widget-instance--toc" data-widget-id="rightbar:1:toc" data-presentation="rightbar">
+
+
+<widget class="widget-wrapper slide-up toc" id="data-toc" collapse="false">
+  
+    <div class="widget-header dis-select">
+      <span class="name">本文目录</span>
+      <button type="button" class="cap-action ui-interactive card-hover card-hover--spotlight" data-shell-action="toggle-toc" aria-label="Toggle table of contents" aria-pressed="false"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"></path></svg></span></button>
+    </div>
+  
+  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E5%AE%89%E8%A3%85" data-stellar-navigation=""><span class="toc-text">安装</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E5%91%BD%E4%BB%A4%E8%A1%8C%E6%89%A7%E8%A1%8C-java%E6%96%87%E4%BB%B6" data-stellar-navigation=""><span class="toc-text">命令行执行.java文件</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#idea%E5%AE%89%E8%A3%85%E4%B8%8E%E7%A0%B4%E8%A7%A3" data-stellar-navigation=""><span class="toc-text">idea安装与破解</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#ASCII%E7%A0%81%E8%A1%A8" data-stellar-navigation=""><span class="toc-text">ASCII码表</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#java%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B" data-stellar-navigation=""><span class="toc-text">java数据类型</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E6%96%B9%E6%B3%95" data-stellar-navigation=""><span class="toc-text">方法</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%96%B9%E6%B3%95%E9%87%8D%E8%BD%BD" data-stellar-navigation=""><span class="toc-text">方法重载</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E7%B1%BB%E5%9E%8B%E8%BD%AC%E6%8D%A2" data-stellar-navigation=""><span class="toc-text">类型转换</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E5%B8%B8%E8%A7%81%E8%BD%AC%E6%8D%A2%E8%A7%84%E5%88%99" data-stellar-navigation=""><span class="toc-text">常见转换规则</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E8%A1%A8%E8%BE%BE%E5%BC%8F%E7%9A%84%E8%87%AA%E5%8A%A8%E7%B1%BB%E5%9E%8B%E6%8F%90%E5%8D%87" data-stellar-navigation=""><span class="toc-text">表达式的自动类型提升</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#switch%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9" data-stellar-navigation=""><span class="toc-text">switch注意事项</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#clas%E7%B1%BB" data-stellar-navigation=""><span class="toc-text">clas类</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#javabean%E5%AE%9E%E4%BD%93%E7%B1%BB" data-stellar-navigation=""><span class="toc-text">javabean实体类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%9E%84%E9%80%A0%E5%99%A8" data-stellar-navigation=""><span class="toc-text">构造器</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#static%E5%85%B3%E9%94%AE%E5%AD%97" data-stellar-navigation=""><span class="toc-text">static关键字</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E5%B0%81%E8%A3%85" data-stellar-navigation=""><span class="toc-text">封装</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E7%BB%A7%E6%89%BF" data-stellar-navigation=""><span class="toc-text">继承</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E5%AD%90%E7%B1%BB%E6%9E%84%E9%80%A0%E5%99%A8%E7%89%B9%E7%82%B9" data-stellar-navigation=""><span class="toc-text">子类构造器特点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%96%B9%E6%B3%95%E9%87%8D%E5%86%99" data-stellar-navigation=""><span class="toc-text">方法重写</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E5%A4%9A%E6%80%81" data-stellar-navigation=""><span class="toc-text">多态</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E5%A4%9A%E6%80%81%E4%B8%8B%E7%9A%84%E7%B1%BB%E5%9E%8B%E8%BD%AC%E6%8D%A2" data-stellar-navigation=""><span class="toc-text">多态下的类型转换</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#lombok%E6%8A%80%E6%9C%AF" data-stellar-navigation=""><span class="toc-text">lombok技术</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E6%9D%83%E9%99%90%E4%BF%AE%E9%A5%B0%E7%AC%A6" data-stellar-navigation=""><span class="toc-text">权限修饰符</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#final%E5%85%B3%E9%94%AE%E5%AD%97" data-stellar-navigation=""><span class="toc-text">final关键字</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E5%B8%B8%E9%87%8F" data-stellar-navigation=""><span class="toc-text">常量</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E5%8D%95%E4%BE%8B%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F" data-stellar-navigation=""><span class="toc-text">设计模式——单例设计模式</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E5%8D%95%E4%BE%8B%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F" data-stellar-navigation=""><span class="toc-text">单例设计模式</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#%E9%A5%BF%E6%B1%89%E5%BC%8F%E5%8D%95%E4%BE%8B" data-stellar-navigation=""><span class="toc-text">饿汉式单例</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#%E6%87%92%E6%B1%89%E5%BC%8F%E5%8D%95%E4%BE%8B" data-stellar-navigation=""><span class="toc-text">懒汉式单例</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E6%9E%9A%E4%B8%BE%E7%B1%BB" data-stellar-navigation=""><span class="toc-text">枚举类</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E6%8A%BD%E8%B1%A1%E7%B1%BB" data-stellar-navigation=""><span class="toc-text">抽象类</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F-%E2%80%94%E2%80%94-%E6%A8%A1%E7%89%88%E6%96%B9%E6%B3%95" data-stellar-navigation=""><span class="toc-text">设计模式 —— 模版方法</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E6%8E%A5%E5%8F%A3" data-stellar-navigation=""><span class="toc-text">接口</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E6%8A%BD%E8%B1%A1%E7%B1%BB%E5%92%8C%E6%8E%A5%E5%8F%A3%E5%8C%BA%E5%88%AB" data-stellar-navigation=""><span class="toc-text">抽象类和接口区别</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E4%BB%A3%E7%A0%81%E5%9D%97" data-stellar-navigation=""><span class="toc-text">代码块</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E5%86%85%E9%83%A8%E7%B1%BB" data-stellar-navigation=""><span class="toc-text">内部类</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%88%90%E5%91%98%E5%86%85%E9%83%A8%E7%B1%BB" data-stellar-navigation=""><span class="toc-text">成员内部类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E9%9D%99%E6%80%81%E5%86%85%E9%83%A8%E7%B1%BB" data-stellar-navigation=""><span class="toc-text">静态内部类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E5%B1%80%E9%83%A8%E5%86%85%E9%83%A8%E7%B1%BB" data-stellar-navigation=""><span class="toc-text">局部内部类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E5%8C%BF%E5%90%8D%E5%86%85%E9%83%A8%E7%B1%BB" data-stellar-navigation=""><span class="toc-text">匿名内部类</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B" data-stellar-navigation=""><span class="toc-text">函数式编程</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E9%9D%99%E6%80%81%E6%96%B9%E6%B3%95%E5%BC%95%E7%94%A8" data-stellar-navigation=""><span class="toc-text">静态方法引用</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E9%9D%99%E6%80%81%E6%96%B9%E6%B3%95%E5%BC%95%E7%94%A8-1" data-stellar-navigation=""><span class="toc-text">静态方法引用</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%89%B9%E5%AE%9A%E7%B1%BB%E7%9A%84%E6%96%B9%E6%B3%95%E5%BC%95%E7%94%A8" data-stellar-navigation=""><span class="toc-text">特定类的方法引用</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%9E%84%E9%80%A0%E5%99%A8%E5%BC%95%E7%94%A8" data-stellar-navigation=""><span class="toc-text">构造器引用</span></a></li></ol></li></ol></div>
+  <div class="widget-footer"><a class="top ui-interactive" onclick="util.scrollTop()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M20.536 3.464C22 4.93 22 7.286 22 12s0 7.071-1.465 8.535C19.072 22 16.714 22 12 22s-7.071 0-8.536-1.465C2 19.072 2 16.714 2 12s0-7.071 1.464-8.536C4.93 2 7.286 2 12 2s7.071 0 8.535 1.464" opacity=".5"></path><path fill="currentColor" d="M9.53 12.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 9.56z"></path><path fill="currentColor" d="M9.53 16.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 13.56z"></path></svg></span><span>回到顶部</span></a><a class="top ui-interactive" href="#page-bottom" aria-label="直达底部" data-stellar-navigation=""><span class="ui-icon toc-bottom-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 8 5 5 5-5M7 13l5 5 5-5M5 21h14"></path></svg></span><span>直达底部</span></a></div>
+</widget>
+
+
+</div></div></div></div></aside>
+</div><button type="button" class="site-scrim" data-shell-action="dismiss-drawer" aria-label="Close navigation" tabindex="-1"></button><div data-stellar-runtime-region="" class="site-dock" role="group" aria-label="Layout panels">
+  <button type="button" class="site-dock__button site-dock__button--rightbar ui-interactive" aria-label="Open rightbar" aria-controls="rightbar-region" aria-expanded="false" data-shell-action="toggle-rightbar-drawer">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"></path></svg>
+  </button>
+  <button type="button" class="site-dock__button site-dock__button--leftbar ui-interactive" aria-label="Open leftbar" aria-controls="leftbar-region" aria-expanded="false" data-shell-action="toggle-leftbar-drawer">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 11c0-3.771 0-5.657 1.172-6.828C4.343 3 6.229 3 10 3h4c3.771 0 5.657 0 6.828 1.172C22 5.343 22 7.229 22 11v2c0 3.771 0 5.657-1.172 6.828C19.657 21 17.771 21 14 21h-4c-3.771 0-5.657 0-6.828-1.172C2 18.657 2 16.771 2 13z"></path><path id="sep" stroke-linecap="round" d="M5.5 10h6m-5 4h4m4.5 7V3"></path></g></svg>
+  </button>
+</div>
+
+<dialog data-stellar-runtime-region="" class="search-dialog" id="site-search-dialog" aria-labelledby="site-search-title">
+  <div class="search-dialog__panel search-wrapper" id="site-search-wrapper" searching="false">
+    <div class="search-dialog__header">
+      <div class="search-form" role="search">
+        <span class="search-button" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Adapted from Google Material Icons by Material Design Authors - https://github.com/material-icons/material-icons/blob/master/LICENSE --><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3M3 13h3M3 18h8M16.83 13.83l3.76 3.76"></path><circle cx="14" cy="11" r="4"></circle></g></svg></span>
+        <input type="search" class="search-input" id="site-search-input" aria-labelledby="site-search-title" placeholder="搜索">
+      </div>
+      <button type="button" class="search-dialog__close" data-shell-action="close-search" aria-label="关闭搜索">×</button>
+    </div>
+    
+      <div class="search-dialog__scope" role="radiogroup" aria-labelledby="site-search-title" hidden="">
+        <label class="search-dialog__scope-option" data-search-scope-option="all">
+          <input class="ui-radio" type="radio" name="site-search-scope" value="all">
+          <span>全站</span>
+        </label>
+        <label class="search-dialog__scope-option" data-search-scope-option="blog" hidden="">
+          <input class="ui-radio" type="radio" name="site-search-scope" value="blog">
+          <span>博客</span>
+        </label>
+        <label class="search-dialog__scope-option" data-search-scope-option="current" hidden="">
+          <input class="ui-radio" type="radio" name="site-search-scope" value="current">
+          <span data-search-scope-current-label=""></span>
+        </label>
+      </div>
+    
+    <h2 class="search-dialog__title" id="site-search-title">站内搜索</h2>
+    <div class="search-result" id="site-search-result"></div>
+    <div class="search-no-result">没有找到内容！</div>
+  </div>
+</dialog>
+</div><div class="site-scripts">
+<script data-stellar-script="core" src="/hexo-docs/js/stellar-icons.js?v=3ee7da9b9a35894b"></script>
+
+<script data-stellar-script="defines">
+  window.canonical = window.stellarClientData.canonical;
+  const ctx = window.stellarClientData.ctx;
+  window.canonical.param = {permalink: "https://zyxuni.github.io/hexo-docs/wiki/java/", checklink: ctx.services.video.js};
+  ctx.date_suffix = {"just":"刚刚","min":"分钟前","hour":"小时前","day":"天前"};
+  if (ctx.search) Object.assign(ctx.search, {"more":"更多","no_more":"没有更多了"});
+  const def = window.stellarClientData.def;
+  window.ctx = ctx;
+  window.def = def;
+</script>
+
+
+<!-- core: 迁移期 DOM/资源兼容工具；Extension 注册与生命周期由 ESM runtime 所有 -->
+<script data-stellar-script="core" src="/hexo-docs/js/utils.js?v=2.0.0"></script>
+<script data-stellar-script="core" src="/hexo-docs/js/main.js?v=2.0.0" defer=""></script>
+<script data-stellar-script="core" defer="" src="/hexo-docs/js/profile.js?v=2.0.0"></script>
+
+
+
+
+
+<script data-stellar-script="core" type="application/json" id="stellar-runtime-config">{"version":1,"root":"/hexo-docs/","policy":{"cache":{"enabled":true,"defaultTtl":3600,"ttl":{"giscus":600,"waline":600,"artalk":600,"memos":600,"memos-user":86400,"sites":86400,"friends":86400,"friends_and_posts":86400,"siteinfo":86400},"maxEntries":200},"request":{"retries":2,"timeoutMs":5000,"idleTimeoutMs":3000,"maxCacheEntryBytes":204800},"features":{"codeCopyToastMs":2500},"providers":{"linkPrefetch":"flying_pages","lightbox":"fancybox","diagrams":"mermaid"}},"extensions":[{"id":"pin-slider","module":"/js/runtime/extensions/pin-slider.js","scope":"region","when":{"selector":".pin-slider"},"config":{}},{"id":"page-controls","module":"/js/runtime/extensions/page-controls.js","scope":"region","when":{"always":true},"config":{"highlight":"/js/search/highlight.js","tagtree":"/js/tagtree.js"}},{"id":"partial-navigation","module":"/js/runtime/extensions/partial-navigation.js","scope":"document","when":{"always":true},"config":{}},{"id":"search","module":"/js/runtime/extensions/search.js","scope":"document","when":{"selector":".search-input"},"config":{"provider":"local","options":{"scope":"all","includeContent":true,"cacheTtlSeconds":86400},"assets":{"client":null,"provider":"/js/search/local-search.js","shortcut":"/js/search/shortcut.js"}}},{"id":"hero-parallax","module":"/js/runtime/extensions/hero-parallax.js","scope":"region","when":{"selector":".wiki-hero"},"config":{}},{"id":"hero-effect","module":"/js/runtime/extensions/hero-effect.js","scope":"region","when":{"selector":"canvas[data-hero-effect]"},"config":{}},{"id":"lazy-loading","module":"/js/runtime/extensions/lazy-loading.js","scope":"document","when":{"always":true},"config":{"asset":"https://gcore.jsdelivr.net/npm/vanilla-lazyload@19.1/dist/lazyload.min.js"}},{"id":"deferred-icons","module":"/js/runtime/extensions/deferred-icons.js","scope":"region","when":{"selector":"svg.icon[data-icon]"},"config":{}},{"id":"dropdown","module":"/js/runtime/extensions/dropdown.js","scope":"region","when":{"selector":"details.dropdown"},"config":{}},{"id":"services","module":"/js/runtime/extensions/services.js","scope":"region","when":{"selector":"#artalk_container, #twikoo_container, #waline_container, .data-service, [class*='ds-'], a[cardlink], a[data-md-link][data-siteinfo-api], .site-card [data-siteinfo-api], .voice\u003eaudio, .video\u003evideo, .chat-file"},"config":{"marked":"https://gcore.jsdelivr.net/npm/marked@13.0/lib/marked.umd.min.js"}},{"id":"settings","module":"/js/runtime/extensions/settings.js","scope":"region","when":{"selector":".settings-page"},"config":{}},{"id":"link-prefetch","module":"/js/runtime/extensions/link-prefetch.js","scope":"document","when":{"always":true},"config":{"asset":"https://gcore.jsdelivr.net/npm/flying-pages@2/flying-pages.min.js"}},{"id":"lightbox","module":"/js/runtime/extensions/lightbox.js","scope":"region","when":{"selector":"[data-fancybox]:not(.error), .with-fancybox, .ds-memos, .timenode p\u003eimg"},"config":{"enabled":true,"selector":".timenode p\u003eimg","assets":{"localCss":"/css/plugins/fancybox.css","js":"https://gcore.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js","css":"https://gcore.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"}}},{"id":"reveal","module":"/js/runtime/extensions/reveal.js","scope":"region","when":{"selector":".slide-up"},"config":{"enabled":true,"duration":800,"interval":200,"distance":8,"blur":4}},{"id":"code-copy","module":"/js/runtime/extensions/code-copy.js","scope":"region","when":{"selector":".code"},"config":{"assets":{"js":"/js/plugins/copycode.js"},"messages":{"label":"复制","copied":"复制成功","denied":"未获得剪贴板权限","unsupported":"当前浏览器不支持剪贴板或页面不是 HTTPS"}}},{"id":"adaptive-text","module":"/js/runtime/extensions/adaptive-text.js","scope":"region","when":{"selector":"[data-text-adaptive]"},"config":{"assets":{"colorJs":"/js/color.js","js":"/js/plugins/adaptive-text.js"}}},{"id":"swiper","module":"/js/runtime/extensions/swiper.js","scope":"region","when":{"selector":"#swiper-api"},"config":{"assets":{"localCss":"/css/plugins/swiper.css","js":"https://unpkg.com/swiper@10.3/swiper-bundle.min.js","css":"https://unpkg.com/swiper@10.3/swiper-bundle.min.css"}}}]}</script>
+<script data-stellar-script="core" type="module" src="/hexo-docs/js/runtime/index.js?v=2.0.0&amp;runtime=1"></script>
+
+
+<!-- inject -->
+
+
+<script data-stellar-script="core" defer="" src="/hexo-docs/js/navigation-init.js?v=2.0.0"></script>
+</div><div id="page-bottom" aria-hidden="true"></div>
+
+<script type="application/json" id="stellar-navigation-config">{"collection":"[\"wiki\",\"java\"]","url":"https://zyxuni.github.io/hexo-docs/wiki/java/","signature":"07edbbbc1df2886673a08bbe219db9aac7f3b1b4adfc8209ed743a951c882a9e"}</script></body></html>
