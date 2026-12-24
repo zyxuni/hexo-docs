@@ -1,0 +1,13 @@
+name: 自定义指令
+route:
+  path: /notes/directive/
+listing:
+  order: 1
+  per_page: 10
+  sort:
+    field: updated
+    direction: desc
+visibility:
+  listed: true
+  searchable: true
+active_menu: notebooks

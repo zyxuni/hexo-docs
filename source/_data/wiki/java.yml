@@ -1,0 +1,9 @@
+name: Java 知识库
+description: 整理 Java 学习内容
+route:
+  path: /wiki/back/java
+active_menu: wiki
+navigation:
+  tree:
+    java基础:
+      - index.html

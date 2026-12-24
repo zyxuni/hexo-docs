@@ -3,8 +3,10 @@ title: 写作与预览
 collection:
   profile: wiki
   id: hexo
-permalink: /wiki/hexo/writing/
+permalink: wiki/hexo/writing/
 ---
+
+[//]: # ({% toc wiki:hexo 全部章节 open:true %})
 
 ## 写博客
 
@@ -20,7 +22,7 @@ permalink: /wiki/hexo/writing/
 
 ## 写 Wiki
 
-运行 `npx hexo new wiki "新章节" --path ../wiki/hexo/my-chapter.md`，并在 `source/_data/wiki/hexo.yml` 的 `navigation.tree` 中增加 `/my-chapter/`（相对于 `route.path`）。
+运行 `npx hexo new wiki "新章节" --path ../wiki/hexo/my-chapter.md`，并在 `source/_data/wiki/hexo.yml` 的 `navigation.tree` 中增加 `my-chapter/`（相对于 `route.path`，不带开头斜杠）。
 
 ## 本地预览
 

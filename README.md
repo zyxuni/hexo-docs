@@ -1,5 +1,24 @@
 # zyxuin 的 Hexo 知识库
 
+Markdown 引用本地图片时写 `![说明](/images/图片.jpg)`，文件放在 `source/images/`。主题会自动添加 `/hexo-docs/` 站点前缀，不要在 Markdown 图片地址里重复添加；中文文件名也可以使用。
+
+## 多彩快捷键卡片
+
+在博客、笔记或 Wiki 的 Markdown 正文中填写：
+
+```text
+{% shortcut_cards %}
+- title: 运行当前文档
+  keys: '⌃ + ⇧ + R'
+- title: 返回上一个光标位置
+  keys: '⌘ + ['
+{% endshortcut_cards %}
+```
+
+每组 `title` 和 `keys` 生成一张卡片，颜色自动轮换，键位用 `+` 分隔。示例笔记是 `source/notes/dev/idea-shortcuts.md`。卡片样式位于 `source/css/shortcut-cards.css`，标签实现在 `scripts/shortcut-cards.js`；新增标签脚本后需要重启 Hexo 预览服务。
+
+笔记文件如果命名为 `source/notes/dev/index.md`，请设置独立地址，例如 `permalink: notes/dev/idea-shortcuts/`，避免与笔记本自动生成的 `/notes/dev/` 列表页重叠。卡片样式使用 `data-stellar-page-style` 标记，支持主题的局部页面跳转。
+
 本站使用 Hexo + Stellar 2。日常修改 `source/`、`scaffolds/` 和两个配置文件即可；`public/` 是生成结果，不要直接在那里写文章。根目录现有的 HTML 也不是内容源文件。
 
 ## 先看效果
@@ -114,12 +133,24 @@ npx hexo new wiki "新章节" --path ../wiki/hexo/my-chapter.md
 navigation:
   tree:
     入门:
-      - /
-      - /writing/
-      - /my-chapter/
+      - index.html
+      - writing/
+      - my-chapter/
 ```
 
-目录的顺序就是章节顺序。目录项填写相对于 `route.path` 的路径。例如 `route.path: /wiki/hexo/` 配合 `/writing/`，对应 `/wiki/hexo/writing/`。不要在目录项里重复写 `/wiki/hexo/`。
+目录的顺序就是章节顺序。目录项填写不带开头斜杠的相对路径：`index.html` 对应 Wiki 首页，`writing/` 对应 `/wiki/hexo/writing/`。不要写成 `/` 或 `/writing/`，否则当前主题直接拼接路径时会产生双斜杠，匹配失败后可能错误地选择其他章节作为首页。
+
+Wiki 页面中的 `permalink` 同样不要带开头斜杠，例如 `permalink: wiki/hexo/`。浏览器访问地址仍然是 `/hexo-docs/wiki/hexo/`，不会改变。
+
+### 在正文查看全部章节
+
+Wiki 页面的左栏主菜单下方是整本 Wiki 的章节目录，右栏“本文目录”则是当前这一篇文章的小标题。正文顶部也可以放置主题内置章节目录：
+
+```text
+{% toc wiki:hexo 全部章节 open:true %}
+```
+
+`hexo` 是 Wiki ID，Java 页面改成 `wiki:java`。目录会读取对应集合配置中的 `navigation.tree`，不需要逐条手写链接。现有 Wiki 页面和 `wiki` 新建模板已加入该目录；新建其他 Wiki 时，记得同时修改模板生成文件中的 `collection.id` 和 `wiki:` 后面的 ID。
 
 ## 新建整个 Wiki
 
@@ -140,7 +171,7 @@ active_menu: wiki
 navigation:
   tree:
     基础:
-      - /
+      - index.html
 ```
 
 首页内容：
@@ -151,13 +182,21 @@ title: JavaScript 知识库
 collection:
   profile: wiki
   id: javascript
-permalink: /wiki/javascript/
+permalink: wiki/javascript/
 ---
 
 这里写知识库简介。
 ```
 
-`source/_data/wiki/` 下每个 YAML 文件代表一个 Wiki，`/wiki/` 总入口会自动列出它们。
+`source/_data/wiki/` 下每个 YAML 文件代表一个 Wiki。还需要把它的 ID 加入 `source/_data/wiki.yml` 上架列表，才能在 `/wiki/` 总入口显示。例如新增 JavaScript 后：
+
+```yaml
+- hexo
+- java
+- javascript
+```
+
+这里填写集合配置文件名（不含 `.yml`），与文章中的 `collection.id` 一致。列表顺序决定总入口的展示顺序；未上架的 Wiki 仍可通过直接链接访问。
 
 ## 生成与部署
 

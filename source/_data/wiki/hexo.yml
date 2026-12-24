@@ -9,5 +9,5 @@ leftbar:
 navigation:
   tree:
     入门:
-      - /
-      - /writing/
+      - index.html
+      - writing/
